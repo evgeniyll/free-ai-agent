@@ -180,7 +180,7 @@ def provider_pollinations(prompt, model):
 PROVIDERS = [
     ("github-models", provider_github_models, "openai/gpt-4.1"),
     ("groq", provider_groq, "openai/gpt-oss-120b"),
-    ("gemini", provider_gemini, "gemini-2.5-pro"),
+    ("gemini", provider_gemini, "gemini-3.8-flash"),
     ("llm7", provider_llm7, "gpt-oss:20b"),
     ("pollinations", provider_pollinations, "openai"),
 ]
@@ -188,7 +188,7 @@ PROVIDERS = [
 FALLBACKS = {
     "github-models": ["openai/gpt-4o-mini", "meta/Llama-4-Scout-17B-16E-Instruct", "deepseek/DeepSeek-V3-0324"],
     "groq": ["llama-3.3-70b-versatile", "qwen/qwen3.8-27b"],
-    "gemini": ["gemini-2.5-pro", "gemini-2.0-flash"],
+    "gemini": ["gemini-3.7-flash", "gemini-3.6-flash", "gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-2.5-flash"],
     "llm7": ["gemma4:31b", "mistral-Nemo-Instruct-2407"],
     "pollinations": ["openai-fast"],
 }
