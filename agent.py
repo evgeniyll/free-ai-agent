@@ -236,6 +236,45 @@ def zai_keys():
     return out
 
 
+def freemodel_keys():
+    keys = []
+    v = os.environ.get("FREEMODEL_API_KEYS") or os.environ.get("FREEMODEL_API_KEY")
+    if v:
+        keys.extend([k.strip() for k in v.split(",") if k.strip()])
+    try:
+        p = os.path.join(os.path.expanduser("~"), ".free-agent", "freemodel_keys.txt")
+        if os.path.exists(p):
+            with open(p) as f:
+                keys.extend([l.strip() for l in f if l.strip()])
+    except Exception:
+        pass
+    out, seen = [], set()
+    for k in keys:
+        if k not in seen:
+            seen.add(k); out.append(k)
+    return out
+
+
+def provider_freemodel(prompt, model):
+    keys = freemodel_keys()
+    if not keys:
+        raise RuntimeError("no FreeModel keys (set FREEMODEL_API_KEY, free at freemodel.in)")
+    last = None
+    for key in keys:
+        try:
+            url = "https://freemodel.in/v1/chat/completions"
+            headers = {"Authorization": "Bearer " + key, "Content-Type": "application/json"}
+            body = {"model": model, "messages": [{"role": "user", "content": prompt}], "max_tokens": 512}
+            status, raw = http_post(url, headers, body)
+            ans = parse_answer(raw)
+            if ans:
+                return ans
+        except Exception as e:
+            last = e
+            continue
+    raise last or RuntimeError("all FreeModel keys failed")
+
+
 def provider_zai(prompt, model):
     keys = zai_keys()
     if not keys:
@@ -257,6 +296,7 @@ def provider_zai(prompt, model):
 
 
 PROVIDERS = [
+    ("freemodel", provider_freemodel, "gpt-6.2-astra"),
     ("gemini", provider_gemini, "gemini-3.5-flash"),
     ("github-models", provider_github_models, "openai/gpt-4.1"),
     ("openrouter", provider_openrouter, "deepseek/deepseek-r1:free"),
@@ -267,6 +307,7 @@ PROVIDERS = [
 ]
 
 FALLBACKS = {
+    "freemodel": ["gpt-6-luna", "grok-4.7", "claude-haiku-5.5", "glm-5.3-flash", "deepseek-v4.1-flash-1017"],
     "gemini": ["gemini-2.5-pro", "gemini-2.5-flash", "gemini-3.6-flash", "gemini-3.7-flash", "gemini-3.8-flash"],
     "github-models": ["openai/o4-mini", "openai/gpt-4o", "meta/Llama-4-Scout-17B-16E-Instruct", "deepseek/DeepSeek-V3-0324"],
     "openrouter": ["meta-llama/llama-3.3-70b-instruct:free", "qwen/qwen-2.5-72b-instruct:free", "google/gemini-2.0-flash-exp:free"],
