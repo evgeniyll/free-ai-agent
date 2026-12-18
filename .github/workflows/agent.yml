@@ -1,0 +1,38 @@
+name: Free AI Agent
+
+on:
+  workflow_dispatch:
+    inputs:
+      prompt:
+        description: "Prompt for the agent"
+        required: true
+        type: string
+      provider:
+        description: "Provider: auto or one of github-models,groq,gemini,llm7,pollinations"
+        required: false
+        default: "auto"
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run agent
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          python agent.py --provider "${{ inputs.provider }}" "${{ inputs.prompt }}" | tee answer.txt
+      - name: Upload answer
+        uses: actions/upload-artifact@v4
+        with:
+          name: answer
+          path: answer.txt
