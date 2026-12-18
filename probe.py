@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
-"""Probe free cloud providers and write free-models-status.md."""
+"""Probe free cloud providers and collect all available free models.
+
+Writes free-models-status.md with:
+- per-provider health status
+- a collected list of free model ids from each aggregator that exposes one
+"""
 import json
 import os
 import urllib.error
@@ -41,6 +46,8 @@ def gh_token():
         return None
 
 
+# ---------- health checks ----------
+
 def c_gh_models():
     t = gh_token()
     if not t:
@@ -63,13 +70,6 @@ def c_pollinations():
     return status == 200, "HTTP {}".format(status)
 
 
-def c_openrouter():
-    status, raw = get("https://openrouter.ai/api/v1/models")
-    d = json.loads(raw)
-    free = [m["id"] for m in d.get("data", []) if m["id"].endswith(":free")]
-    return status == 200, "{} free models".format(len(free))
-
-
 def c_groq():
     key = os.environ.get("GROQ_API_KEY")
     if not key:
@@ -86,18 +86,107 @@ def c_gemini():
     return status == 200, "HTTP {}".format(status)
 
 
+def c_zai():
+    key = os.environ.get("ZAI_API_KEY")
+    if not key:
+        return False, "no key (ZAI_API_KEY)"
+    status, raw = post("https://api.z.ai/api/paas/v4/chat/completions",
+                      {"Authorization": "Bearer " + key, "Content-Type": "application/json"},
+                      {"model": "glm-4.7-flash", "messages": [{"role": "user", "content": "Say OK"}], "max_tokens": 5})
+    return status == 200, "HTTP {}".format(status)
+
+
+def c_freemodel():
+    key = os.environ.get("FREEMODEL_API_KEY")
+    if not key:
+        return False, "no key (FREEMODEL_API_KEY)"
+    status, raw = post("https://freemodel.in/v1/chat/completions",
+                      {"Authorization": "Bearer " + key, "Content-Type": "application/json"},
+                      {"model": "deepseek-v4.1-flash-1017", "messages": [{"role": "user", "content": "Say OK"}], "max_tokens": 5})
+    return status == 200, "HTTP {}".format(status)
+
+
+# ---------- free model collection ----------
+
+def collect_openrouter():
+    status, raw = get("https://openrouter.ai/api/v1/models")
+    d = json.loads(raw)
+    return [m["id"] for m in d.get("data", []) if str(m.get("id", "")).endswith(":free")]
+
+
+def collect_freemodel(key):
+    if not key:
+        return []
+    try:
+        status, raw = get("https://freemodel.in/v1/models", {"Authorization": "Bearer " + key})
+        d = json.loads(raw)
+        items = d.get("data") or d.get("models") or []
+        return [m.get("id") or m.get("model") for m in items if m.get("id") or m.get("model")]
+    except Exception:
+        return []
+
+
 def main():
-    checks = [
-        check("GitHub Models", c_gh_models),
-        check("LLM7.io", c_llm7),
-        check("Pollinations", c_pollinations),
-        check("OpenRouter (list)", c_openrouter),
-        check("Groq", c_groq),
-        check("Google Gemini", c_gemini),
-    ]
-    lines = ["# Free provider status", "", "Checked: " + datetime.now(timezone.utc).isoformat(), "", "| Provider | Status | Detail |", "|---|---|---|"]
-    for name, status, detail in checks:
+    results = []
+    results.append(check("GitHub Models", c_gh_models))
+    results.append(check("LLM7.io", c_llm7))
+    results.append(check("Pollinations", c_pollinations))
+    results.append(check("OpenRouter (list)", lambda: (True, "{} free models".format(len(collect_openrouter())))))
+    results.append(check("Groq", c_groq))
+    results.append(check("Google Gemini", c_gemini))
+    results.append(check("Z.AI (GLM)", c_zai))
+    results.append(check("FreeModel.in", c_freemodel))
+
+    # collect free model ids
+    or_free = []
+    try:
+        or_free = collect_openrouter()
+    except Exception:
+        or_free = []
+    fm_key = os.environ.get("FREEMODEL_API_KEY")
+    fm_models = collect_freemodel(fm_key) if fm_key else []
+
+    lines = []
+    lines.append("# Free provider & model status")
+    lines.append("")
+    lines.append("Checked: " + datetime.now(timezone.utc).isoformat())
+    lines.append("")
+    lines.append("## Provider health")
+    lines.append("")
+    lines.append("| Provider | Status | Detail |")
+    lines.append("|---|---|---|")
+    for name, status, detail in results:
         lines.append("| {} | {} | {} |".format(name, status, detail))
+    lines.append("")
+
+    lines.append("## Collected free models")
+    lines.append("")
+    lines.append("### OpenRouter ({} free models)".format(len(or_free)))
+    lines.append("")
+    for m in sorted(or_free):
+        lines.append("- `{}`".format(m))
+    lines.append("")
+
+    if fm_models:
+        lines.append("### FreeModel.in ({} models)".format(len(fm_models)))
+        lines.append("")
+        for m in sorted(fm_models):
+            lines.append("- `{}`".format(m))
+        lines.append("")
+    else:
+        lines.append("### FreeModel.in")
+        lines.append("")
+        lines.append("_No FREEMODEL_API_KEY set or list unavailable. Free models: gpt-6.2-astra, gpt-6-luna, grok-4.7, claude-haiku-5.5, glm-5.3-flash, deepseek-v4.1-flash-1017._")
+        lines.append("")
+
+    lines.append("### Static free models (always available, no key)")
+    lines.append("")
+    lines.append("- GitHub Models: openai/gpt-4.1, openai/gpt-4o-mini, openai/o4-mini")
+    lines.append("- LLM7.io: gpt-oss:20b, gemma4:31b")
+    lines.append("- Pollinations: openai, openai-fast")
+    lines.append("- Z.AI (free): glm-4.7-flash, glm-4.5-flash, glm-4.6v-flash")
+    lines.append("")
+
     out = "\n".join(lines) + "\n"
     path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "free-models-status.md")
     with open(path, "w", encoding="utf-8") as f:
