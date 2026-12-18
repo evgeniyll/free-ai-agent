@@ -76,26 +76,85 @@ def provider_github_models(prompt, model):
     return parse_answer(raw)
 
 
+def groq_keys():
+    keys = []
+    v = os.environ.get("GROQ_API_KEYS") or os.environ.get("GROQ_API_KEY")
+    if v:
+        keys.extend([k.strip() for k in v.split(",") if k.strip()])
+    try:
+        p = os.path.join(os.path.expanduser("~"), ".free-agent", "groq_keys.txt")
+        if os.path.exists(p):
+            with open(p) as f:
+                keys.extend([l.strip() for l in f if l.strip()])
+    except Exception:
+        pass
+    out, seen = [], set()
+    for k in keys:
+        if k not in seen:
+            seen.add(k); out.append(k)
+    return out
+
+
 def provider_groq(prompt, model):
-    key = os.environ.get("GROQ_API_KEY")
-    if not key:
-        raise RuntimeError("GROQ_API_KEY not set")
-    url = "https://api.groq.com/openai/v1/chat/completions"
-    headers = {"Authorization": "Bearer " + key, "Content-Type": "application/json"}
-    body = {"model": model, "messages": [{"role": "user", "content": prompt}], "max_tokens": 512}
-    status, raw = http_post(url, headers, body)
-    return parse_answer(raw)
+    keys = groq_keys()
+    if not keys:
+        raise RuntimeError("no Groq keys (set GROQ_API_KEY or GROQ_API_KEYS)")
+    last = None
+    for key in keys:
+        try:
+            url = "https://api.groq.com/openai/v1/chat/completions"
+            headers = {"Authorization": "Bearer " + key, "Content-Type": "application/json"}
+            body = {"model": model, "messages": [{"role": "user", "content": prompt}], "max_tokens": 512}
+            status, raw = http_post(url, headers, body)
+            ans = parse_answer(raw)
+            if ans:
+                return ans
+        except Exception as e:
+            last = e
+            continue
+    raise last or RuntimeError("all Groq keys failed")
+
+
+def gemini_keys():
+    keys = []
+    for var in ("GEMINI_API_KEYS", "GEMINI_API_KEY", "GOOGLE_API_KEY"):
+        v = os.environ.get(var)
+        if v:
+            keys.extend([k.strip() for k in v.split(",") if k.strip()])
+    # also read from a local file if present
+    try:
+        p = os.path.join(os.path.expanduser("~"), ".free-agent", "gemini_keys.txt")
+        if os.path.exists(p):
+            with open(p) as f:
+                keys.extend([l.strip() for l in f if l.strip()])
+    except Exception:
+        pass
+    # de-duplicate preserving order
+    out, seen = [], set()
+    for k in keys:
+        if k not in seen:
+            seen.add(k); out.append(k)
+    return out
 
 
 def provider_gemini(prompt, model):
-    key = os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY")
-    if not key:
-        raise RuntimeError("GEMINI_API_KEY not set")
-    url = "https://generativelanguage.googleapis.com/v1beta/models/{}:generateContent?key={}".format(model, key)
-    headers = {"Content-Type": "application/json"}
-    body = {"contents": [{"parts": [{"text": prompt}]}]}
-    status, raw = http_post(url, headers, body)
-    return parse_answer(raw)
+    keys = gemini_keys()
+    if not keys:
+        raise RuntimeError("no Gemini keys (set GEMINI_API_KEY or GEMINI_API_KEYS)")
+    last = None
+    for key in keys:
+        try:
+            url = "https://generativelanguage.googleapis.com/v1beta/models/{}:generateContent?key={}".format(model, key)
+            headers = {"Content-Type": "application/json"}
+            body = {"contents": [{"parts": [{"text": prompt}]}]}
+            status, raw = http_post(url, headers, body)
+            ans = parse_answer(raw)
+            if ans:
+                return ans
+        except Exception as e:
+            last = e
+            continue
+    raise last or RuntimeError("all Gemini keys failed")
 
 
 def provider_llm7(prompt, model):
@@ -117,7 +176,7 @@ def provider_pollinations(prompt, model):
 PROVIDERS = [
     ("github-models", provider_github_models, "openai/gpt-4.1"),
     ("groq", provider_groq, "openai/gpt-oss-120b"),
-    ("gemini", provider_gemini, "gemini-2.5-flash"),
+    ("gemini", provider_gemini, "gemini-2.5-pro"),
     ("llm7", provider_llm7, "gpt-oss:20b"),
     ("pollinations", provider_pollinations, "openai"),
 ]
