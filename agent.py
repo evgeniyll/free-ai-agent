@@ -23,8 +23,12 @@ TIMEOUT = 60
 def http_post(url, headers, body):
     data = json.dumps(body).encode("utf-8")
     req = urllib.request.Request(url, data=data, headers=headers, method="POST")
-    with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
-        return r.status, r.read().decode("utf-8", "replace")
+    try:
+        with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
+            return r.status, r.read().decode("utf-8", "replace")
+    except urllib.error.HTTPError as e:
+        body = e.read().decode("utf-8", "replace")
+        raise RuntimeError("HTTP {} {}: {}".format(e.code, e.reason, body[:300]))
 
 
 def http_get(url, headers=None):
