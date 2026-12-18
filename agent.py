@@ -177,6 +177,46 @@ def provider_pollinations(prompt, model):
     return parse_answer(raw)
 
 
+def openrouter_keys():
+    keys = []
+    v = os.environ.get("OPENROUTER_API_KEYS") or os.environ.get("OPENROUTER_API_KEY")
+    if v:
+        keys.extend([k.strip() for k in v.split(",") if k.strip()])
+    try:
+        p = os.path.join(os.path.expanduser("~"), ".free-agent", "openrouter_keys.txt")
+        if os.path.exists(p):
+            with open(p) as f:
+                keys.extend([l.strip() for l in f if l.strip()])
+    except Exception:
+        pass
+    out, seen = [], set()
+    for k in keys:
+        if k not in seen:
+            seen.add(k); out.append(k)
+    return out
+
+
+def provider_openrouter(prompt, model):
+    keys = openrouter_keys()
+    if not keys:
+        raise RuntimeError("no OpenRouter keys (set OPENROUTER_API_KEY, free at openrouter.ai)")
+    last = None
+    for key in keys:
+        try:
+            url = "https://openrouter.ai/api/v1/chat/completions"
+            headers = {"Authorization": "Bearer " + key, "Content-Type": "application/json",
+                       "HTTP-Referer": "https://github.com/evgeniyll/free-ai-agent", "X-Title": "free-ai-agent"}
+            body = {"model": model, "messages": [{"role": "user", "content": prompt}], "max_tokens": 512}
+            status, raw = http_post(url, headers, body)
+            ans = parse_answer(raw)
+            if ans:
+                return ans
+        except Exception as e:
+            last = e
+            continue
+    raise last or RuntimeError("all OpenRouter keys failed")
+
+
 def zai_keys():
     keys = []
     v = os.environ.get("ZAI_API_KEYS") or os.environ.get("ZAI_API_KEY")
@@ -217,21 +257,23 @@ def provider_zai(prompt, model):
 
 
 PROVIDERS = [
+    ("gemini", provider_gemini, "gemini-2.5-pro"),
     ("github-models", provider_github_models, "openai/gpt-4.1"),
+    ("openrouter", provider_openrouter, "deepseek/deepseek-r1:free"),
     ("groq", provider_groq, "openai/gpt-oss-120b"),
-    ("gemini", provider_gemini, "gemini-3.5-flash"),
+    ("zai-glm", provider_zai, "glm-4.7-flash"),
     ("llm7", provider_llm7, "gpt-oss:20b"),
     ("pollinations", provider_pollinations, "openai"),
-    ("zai-glm", provider_zai, "glm-4.7-flash"),
 ]
 
 FALLBACKS = {
-    "github-models": ["openai/gpt-4o-mini", "meta/Llama-4-Scout-17B-16E-Instruct", "deepseek/DeepSeek-V3-0324"],
+    "gemini": ["gemini-2.5-flash", "gemini-3.5-flash", "gemini-3.6-flash", "gemini-3.7-flash", "gemini-3.8-flash"],
+    "github-models": ["openai/o4-mini", "openai/gpt-4o", "meta/Llama-4-Scout-17B-16E-Instruct", "deepseek/DeepSeek-V3-0324"],
+    "openrouter": ["meta-llama/llama-3.3-70b-instruct:free", "qwen/qwen-2.5-72b-instruct:free", "google/gemini-2.0-flash-exp:free"],
     "groq": ["llama-3.3-70b-versatile", "qwen/qwen3.8-27b"],
-    "gemini": ["gemini-3.8-flash", "gemini-3.7-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite", "gemini-2.5-flash"],
+    "zai-glm": ["glm-4.5-flash", "glm-4.6v-flash"],
     "llm7": ["gemma4:31b", "mistral-Nemo-Instruct-2407"],
     "pollinations": ["openai-fast"],
-    "zai-glm": ["glm-4.5-flash", "glm-4.6v-flash"],
 }
 
 
