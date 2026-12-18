@@ -177,12 +177,52 @@ def provider_pollinations(prompt, model):
     return parse_answer(raw)
 
 
+def zai_keys():
+    keys = []
+    v = os.environ.get("ZAI_API_KEYS") or os.environ.get("ZAI_API_KEY")
+    if v:
+        keys.extend([k.strip() for k in v.split(",") if k.strip()])
+    try:
+        p = os.path.join(os.path.expanduser("~"), ".free-agent", "zai_keys.txt")
+        if os.path.exists(p):
+            with open(p) as f:
+                keys.extend([l.strip() for l in f if l.strip()])
+    except Exception:
+        pass
+    out, seen = [], set()
+    for k in keys:
+        if k not in seen:
+            seen.add(k); out.append(k)
+    return out
+
+
+def provider_zai(prompt, model):
+    keys = zai_keys()
+    if not keys:
+        raise RuntimeError("no Z.AI keys (set ZAI_API_KEY)")
+    last = None
+    for key in keys:
+        try:
+            url = "https://api.z.ai/api/paas/v4/chat/completions"
+            headers = {"Authorization": "Bearer " + key, "Content-Type": "application/json"}
+            body = {"model": model, "messages": [{"role": "user", "content": prompt}], "max_tokens": 512}
+            status, raw = http_post(url, headers, body)
+            ans = parse_answer(raw)
+            if ans:
+                return ans
+        except Exception as e:
+            last = e
+            continue
+    raise last or RuntimeError("all Z.AI keys failed")
+
+
 PROVIDERS = [
     ("github-models", provider_github_models, "openai/gpt-4.1"),
     ("groq", provider_groq, "openai/gpt-oss-120b"),
     ("gemini", provider_gemini, "gemini-3.5-flash"),
     ("llm7", provider_llm7, "gpt-oss:20b"),
     ("pollinations", provider_pollinations, "openai"),
+    ("zai-glm", provider_zai, "glm-4.7-flash"),
 ]
 
 FALLBACKS = {
@@ -191,6 +231,7 @@ FALLBACKS = {
     "gemini": ["gemini-3.8-flash", "gemini-3.7-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite", "gemini-2.5-flash"],
     "llm7": ["gemma4:31b", "mistral-Nemo-Instruct-2407"],
     "pollinations": ["openai-fast"],
+    "zai-glm": ["glm-4.5-flash", "glm-4.6v-flash"],
 }
 
 
