@@ -257,7 +257,7 @@ def provider_zai(prompt, model):
 
 
 PROVIDERS = [
-    ("gemini", provider_gemini, "gemini-2.5-pro"),
+    ("gemini", provider_gemini, "gemini-3.5-flash"),
     ("github-models", provider_github_models, "openai/gpt-4.1"),
     ("openrouter", provider_openrouter, "deepseek/deepseek-r1:free"),
     ("groq", provider_groq, "openai/gpt-oss-120b"),
@@ -267,7 +267,7 @@ PROVIDERS = [
 ]
 
 FALLBACKS = {
-    "gemini": ["gemini-2.5-flash", "gemini-3.5-flash", "gemini-3.6-flash", "gemini-3.7-flash", "gemini-3.8-flash"],
+    "gemini": ["gemini-2.5-pro", "gemini-2.5-flash", "gemini-3.6-flash", "gemini-3.7-flash", "gemini-3.8-flash"],
     "github-models": ["openai/o4-mini", "openai/gpt-4o", "meta/Llama-4-Scout-17B-16E-Instruct", "deepseek/DeepSeek-V3-0324"],
     "openrouter": ["meta-llama/llama-3.3-70b-instruct:free", "qwen/qwen-2.5-72b-instruct:free", "google/gemini-2.0-flash-exp:free"],
     "groq": ["llama-3.3-70b-versatile", "qwen/qwen3.8-27b"],
@@ -287,6 +287,7 @@ def try_provider(name, fn, primary, prompt):
                 raise RuntimeError("empty answer")
             return m, ans
         except Exception as e:
+            print("[{}] {} FAILED: {}".format(name, m, str(e)[:200]), file=sys.stderr)
             last_err = e
             continue
     raise last_err
