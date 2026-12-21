@@ -1,0 +1,30 @@
+Design 3 realistic ways to earn money online with free AI tools and choose one with a 7-day action plan
+Build a micro-SaaS idea that solves one small problem and can be sold for $5-15 per month
+Create a plan for selling AI-generated digital products (templates, prompts, ebooks) with zero budget
+Find freelance gigs where AI can speed up delivery and write a proposal template for each
+Plan an affiliate marketing niche site powered by AI content with a 30-day traffic plan
+Design a YouTube Shorts/TikTok content farm using free AI tools and a monetization path
+Create a service: AI-assisted resume and cover letter writing with pricing and outreach script
+Plan a local business lead generation service using AI and free data sources
+Design a chatbot-as-a-service for small businesses with pricing and onboarding steps
+Create a plan to sell AI-generated logos and branding kits on marketplaces
+Find ways to earn with AI voiceovers and short-form video automation
+Design a newsletter business using AI research and curation with a growth plan
+Create a micro-consulting offer: AI workflow automation for solopreneurs
+Plan an Etsy shop with AI-generated printables and a listing strategy
+Design a cold email outreach service powered by AI personalization
+Create a plan for flipping domains or social accounts using AI valuation
+Find ways to earn with AI code generation: small scripts and automation for clients
+Design a tutoring or coaching product using AI to create lessons and quizzes
+Create a plan to monetize an AI prompt library or template store
+Design a zero-budget agency model: AI does 80% of work, human sells and reviews
+Design the architecture of an AI browser IDE: TypeScript frontend, Chrome DevTools Protocol backend, safe file system access
+Build a file system module for the AI browser IDE: list, read, write, search files with permission checks
+Design a search and sorting engine for files and web results with filters and ranking
+Implement web page control via Chrome DevTools Protocol: navigate, click, type, scroll, extract
+Add stealth and human-like behavior to browser automation to avoid detection
+Design dynamic UI changes: AI can modify HTML/CSS/TS files and hot-reload the interface
+Integrate a code editor (Monaco) and run TypeScript programs directly in the browser
+Improve browser speed: caching, lazy loading, and resource blocking strategies
+Add new browser features: screenshot, DOM inspector, network log, console capture
+Define security and permissions model for AI file and browser control

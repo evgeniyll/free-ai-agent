@@ -1,0 +1,43 @@
+name: Agent Army Money and Browser IDE
+
+on:
+  workflow_dispatch:
+    inputs:
+      agents:
+        description: "Number of agents"
+        required: false
+        default: "30"
+        type: string
+      concurrency:
+        description: "Parallel workers"
+        required: false
+        default: "6"
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  army:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run agent army
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ZAI_API_KEY: ${{ secrets.ZAI_API_KEY }}
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          FREEMODEL_API_KEY: ${{ secrets.FREEMODEL_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: |
+          python army.py --tasks tasks_money_browser.txt --agents "${{ inputs.agents }}" --concurrency "${{ inputs.concurrency }}" --thinking --out army_money_browser
+      - name: Upload results
+        uses: actions/upload-artifact@v4
+        with:
+          name: army_money_browser
+          path: army_money_browser/
