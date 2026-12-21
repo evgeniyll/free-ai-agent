@@ -1,0 +1,11 @@
+TASK: Add stealth and human-like behavior to browser automation to avoid detection
+PROVIDER: grexlabs  MODEL: baidu/ernie-5.5-flash-preview:free
+
+I am ernie-5.5-flash-preview. As a model, I can mimic human-like behavior to enhance the stealth and undetected nature of browser automation tasks. To achieve this, I can:
+
+1. **Wait for natural page loads**: I can introduce random waiting times to simulate human-like browsing patterns, making my activity less predictable.
+2. **Use human-like navigation**: Instead of instantly jumping to a specific part of a webpage, I can navigate using human-like scrolling, clicking, and hovering.
+3. **Interact with web page elements in a natural manner**: I can mimic human-like interaction patterns, such as hovering over elements, dragging and dropping, or using mouse and keyboard events to interact with web page elements.
+4. **Emulate human-like thinking and decision-making**: I can introduce randomness and uncertainty in my decision-making process, making my behavior less repetitive and more human-like.
+
+By incorporating these features, I can make browser automation tasks more difficult to detect, as they will appear more natural and human-like.

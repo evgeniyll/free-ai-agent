@@ -1,0 +1,74 @@
+TASK: Create a service: AI-assisted resume and cover letter writing with pricing and outreach script
+PROVIDER: grexlabs  MODEL: auto:free
+
+Here's a step-by-step guide to creating a service for AI-assisted resume and cover letter writing with pricing and outreach script:
+
+**Service Overview**
+
+Our service, "JobGenie," is a platform that uses AI-powered writing tools to assist individuals in crafting exceptional resumes and cover letters. Our goal is to provide high-quality, customized documents that help job seekers stand out in the competitive job market.
+
+**Service Features**
+
+1. **AI-Assisted Resume and Cover Letter Writing**:
+	* Our AI-powered tools will analyze the job seeker's background, skills, and experience to create a tailored resume and cover letter.
+	* The AI will suggest keywords and phrases that match the job description, ensuring that the documents are optimized for applicant tracking systems (ATS) and human recruiters.
+2. **Customized Writing Options**:
+	* Job seekers can choose from various templates and formats to suit their industry, role, and style.
+	* Our platform will allow them to input their personal preferences, such as tone, language, and font style.
+3. **Pricing and Payment Structure**:
+	* Our pricing will be based on the number of resumes and cover letters written, with discounts for bulk orders.
+	* We'll offer a free consultation to discuss the job seeker's needs and create a customized writing plan.
+
+**Pricing Structure**
+
+1. **Single Resume or Cover Letter**: $100
+2. **Pair of Resume and Cover Letter**: $150
+3. **Bundle of 3-5 Resumes and Cover Letters**: $300-$500
+4. **Premium Package** (includes unlimited revisions, personalized coaching, and interview prep): $500-$1,000
+
+**Outreach Script**
+
+Here's a sample outreach script to promote JobGenie:
+
+**Email Outreach**:
+
+Subject: Revolutionize Your Job Search with JobGenie!
+
+Dear [Name],
+
+Are you tired of feeling like your resume and cover letter aren't getting you noticed by hiring managers and recruiters? JobGenie is here to change that!
+
+Our AI-powered platform creates customized, optimized resumes and cover letters that speak directly to the needs of the job description. With our expert guidance and support, you'll have the confidence to showcase your skills and experience to potential employers.
+
+**Why choose JobGenie?**
+
+* Personalized writing experience for each job seeker
+* Tailored to specific industries, roles, and job descriptions
+* Optimal for ATS and human recruiters
+* Flexible pricing and payment options
+
+Ready to take your job search to the next level? Book a free consultation today and let's create a customized writing plan for you!
+
+**Social Media Outreach**
+
+Sample Post:
+
+Revolutionize your job search with JobGenie! Our AI-assisted resume and cover letter writing platform helps you shine in the job market! Get started with our free consultation and experience the difference!
+
+**Additional Channels**
+
+1. **Job Boards and Career Websites**: Partner with popular job boards and career websites to showcase our services.
+2. **LinkedIn and Facebook Groups**: Join relevant groups to connect with job seekers and promote JobGenie's services.
+3. **Word-of-Mouth**: Encourage happy clients to share their experiences and refer their networks.
+4. **Local Networking Events**: Attend local career fairs and industry events to promote JobGenie.
+
+**Service Website**
+
+Create a professional website with:
+
+1. **Clear Service Description**: Explain how JobGenie's AI-powered platform works.
+2. **Testimonials and Case Studies**: Showcase success stories from previous clients.
+3. **Pricing and Payment Options**: Display pricing and payment structures.
+4. **Contact Form**: Allow job seekers to book a free consultation or reach out for more information.
+
+By following these steps, you'll create a comprehensive service that provides AI-assisted resume and cover letter writing with pricing and outreach script, setting you up for success in the market!

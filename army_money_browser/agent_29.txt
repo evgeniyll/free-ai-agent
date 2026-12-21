@@ -1,0 +1,4 @@
+TASK: Add new browser features: screenshot, DOM inspector, network log, console capture
+PROVIDER: github-models  MODEL: openai/gpt-4.1
+
+OK

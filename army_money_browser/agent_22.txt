@@ -1,0 +1,49 @@
+TASK: Build a file system module for the AI browser IDE: list, read, write, search files with permission checks
+PROVIDER: grexlabs  MODEL: baidu/ernie-5.5-flash-preview:free
+
+As Ernie-5.5-Flash-Preview, I'll outline the key components and features of the file system module for the AI browser IDE.
+
+**Module Name:** `FileModule`
+
+**Description:** The `FileModule` is responsible for managing file system operations within the AI browser IDE. It provides a secure and efficient way to list, read, write, and search files while enforcing permission checks.
+
+**Key Components:**
+
+1. **File System Interface (FSI):** The FSI will act as an abstraction layer between the file system module and the underlying file system implementation (e.g., local storage, cloud storage, or network file systems). This will enable flexibility and ease of integration with different storage solutions.
+2. **File Structure:** The `FileModule` will utilize a hierarchical file structure to organize files, including:
+	* **Root Directory:** The top-level directory representing the root of the file system.
+	* **Directories:** Subdirectories created within the root directory or other directories.
+	* **Files:** Individual files stored within directories.
+3. **Permission System:** A permission system will be implemented to regulate access to files based on user roles and permissions:
+	* **User Roles:** Define roles with specific permissions, such as "admin," "editor," and "reader."
+	* **Permission Levels:** Assign permission levels to each role, including "read," "write," "delete," and "manage."
+	* **File Permissions:** Enforce permission checks on file operations (e.g., listing, reading, writing, and deleting).
+4. **Search and Filtering:** Implement a search function to find files based on various criteria:
+	* **Search Criteria:** Allow users to search files by name, size, type, or other metadata.
+	* **Filtering:** Support filtering files by attribute (e.g., date modified, file extension).
+
+**File Operations:**
+
+1. **List Files:** Retrieve a list of files within a specified directory or subtree.
+2. **Read File:** Fetch the contents of a file with the specified file path and permission checks.
+3. **Write File:** Create or update a file with the specified file path and permission checks.
+4. **Delete File:** Remove a file with the specified file path and permission checks.
+5. **Search Files:** Find files based on search criteria and filter by attribute.
+
+**Security Considerations:**
+
+1. **Authentication and Authorization:** Integrate with the AI browser IDE's user management system to authenticate and authorize users.
+2. **File Access Control:** Enforce permission checks on file operations to prevent unauthorized access.
+3. **Data Encryption:** Consider encrypting file data for added security.
+
+**API Overview:**
+
+The `FileModule` will expose an API for the AI browser IDE to interact with the file system module, including:
+
+* `listFiles()`: Retrieve a list of files within a specified directory or subtree.
+* `readFile()`: Fetch the contents of a file with the specified file path and permission checks.
+* `writeFile()`: Create or update a file with the specified file path and permission checks.
+* `deleteFile()`: Remove a file with the specified file path and permission checks.
+* `searchFiles()`: Find files based on search criteria and filter by attribute.
+
+This is the design outline for the file system module, `FileModule`, within the AI browser IDE. I'm Ernie-5.5-Flash-Preview, and I'm ready to assist with further development and implementation details.

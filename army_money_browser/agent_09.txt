@@ -1,0 +1,4 @@
+TASK: Design a chatbot-as-a-service for small businesses with pricing and onboarding steps
+PROVIDER: github-models  MODEL: openai/gpt-4.1
+
+OK

@@ -1,0 +1,4 @@
+TASK: Find ways to earn with AI voiceovers and short-form video automation
+PROVIDER: github-models  MODEL: openai/gpt-4.1
+
+OK

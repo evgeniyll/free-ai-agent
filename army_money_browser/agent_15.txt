@@ -1,0 +1,24 @@
+TASK: Design a cold email outreach service powered by AI personalization
+PROVIDER: grexlabs  MODEL: moonshotai/kimi-k4:free
+
+**Step‑by‑Step Design for an AI‑Powered Cold Email Outreach Service**
+
+---
+
+### 1. Define the Service Scope
+| Aspect | Details |
+|--------|---------|
+| **Target Users** | Sales Development Representatives (SDRs), marketers, outbound teams, freelancers. |
+| **Core Value** | Generate highly personalized cold‑email sequences that increase reply rates while reducing manual research time. |
+| **Delivery Model** | SaaS web platform + API for integration with CRM (e.g., HubSpot, Salesforce) and outreach tools (e.g., Outreach.io, SalesLoft). |
+| **Pricing** | Tiered subscription (Starter, Professional, Enterprise) + pay‑as‑you‑go API credits. |
+
+---
+
+### 2. Architecture Overview
+1. **Frontend (Web UI)**
+   - React/Next.js dashboard for campaign creation, email preview, performance analytics.
+2. **Backend (API & Services)**
+   - **Auth Service** – JWT/OAuth2, role‑based access.
+   - **User & Contact Service** – stores prospect data, integrates with CRM via webhooks or native connectors.
+   - **AI Personalization Engine** – orchestr

@@ -1,0 +1,4 @@
+TASK: Define security and permissions model for AI file and browser control
+PROVIDER: github-models  MODEL: openai/gpt-4.1
+
+OK

@@ -1,0 +1,48 @@
+TASK: Implement web page control via Chrome DevTools Protocol: navigate, click, type, scroll, extract
+PROVIDER: grexlabs  MODEL: deepseek/deepseek-r2:free
+
+Here's the step-by-step thought process:
+
+1. **Understand the context**: Chrome DevTools Protocol is an interface for communicating with and controlling web pages via APIs.
+2. **Identify the specific actions needed**: The problem mentions implementing several actions on a web page via this protocol:
+	* Navigate: Load or navigate to a different URL.
+	* Click: Simulate a user clicking on an element or button.
+	* Type: Enter text into an input field or textarea.
+	* Scroll: Move the page to a specific location or size.
+	* Extract: Get information from the page, such as element properties or text content.
+3. **Determine the protocol-specific methods**: To perform these actions, we'll need to use the appropriate methods from the Chrome DevTools Protocol API. The methods will be specific to each action:
+	* Navigate: `Page.loadURL` or `Page.reload` methods.
+	* Click: `Target.click` method.
+	* Type: `Page.type` method.
+	* Scroll: `Page.scrollRect` or `Page.scrollTo` methods.
+	* Extract: `Page.$` property (used to get information about an element) or `Page.executeScript` method.
+4. **Implement the actions**: Once we've identified the methods, we'll need to use them in a way that makes sense for the specific action. For example:
+	* To navigate, we'd call `Page.loadURL` with the new URL as an argument.
+	* To click, we'd call `Target.click` on the element we want to simulate a click on.
+	* To type, we'd call `Page.type` with the input field or textarea's `id` or `name` as an argument.
+	* To scroll, we'd call `Page.scrollRect` or `Page.scrollTo` with the desired coordinates or position as an argument.
+	* To extract information, we'd use the `Page.$` property to get the element's properties or call `Page.executeScript` with a function to execute on the page.
+
+Here are some examples of how these actions might be implemented using the Chrome DevTools Protocol API:
+
+```javascript
+// Navigate to a new URL
+Page.loadURL("https://example.com");
+
+// Click on an element
+Target.click("button#submit");
+
+// Type text into an input field
+Page.type("input#username", "johnDoe");
+
+// Scroll to a specific location
+Page.scrollTo(500, 300);
+
+// Get information about an element
+console.log(Page.$("button#submit"));
+
+// Execute a script on the page
+Page.executeScript("console.log('Hello, world!');");
+```
+
+Note that these are just examples, and the actual implementation will depend on the specific requirements and constraints of the problem.

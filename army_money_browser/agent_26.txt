@@ -1,0 +1,4 @@
+TASK: Design dynamic UI changes: AI can modify HTML/CSS/TS files and hot-reload the interface
+PROVIDER: grexlabs  MODEL: inclusionai/ling-3.2-flash:free
+
+ling-3.2-flash

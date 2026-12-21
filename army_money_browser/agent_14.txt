@@ -1,0 +1,24 @@
+TASK: Plan an Etsy shop with AI-generated printables and a listing strategy
+PROVIDER: grexlabs  MODEL: deepseek/deepseek-v4:free
+
+**Step‑by‑Step Plan for an Etsy Shop Selling AI‑Generated Printables**
+
+---
+
+### 1️⃣ Define Your Niche & Target Audience
+| Action | Details |
+|--------|---------|
+| **Pick a sub‑niche** | Choose a focused theme (e.g., “Boho wall art quotes”, “Kids educational flashcards”, “Minimalist planner pages”). |
+| **Identify buyer personas** | Age, interests, buying frequency, price sensitivity. Use Etsy search & Google Trends to validate demand. |
+| **Check competition** | Search Etsy for top‑selling printable listings in your niche; note price range, title structure, and reviews. |
+
+### 2️⃣ Choose AI‑Generation Tools & Workflow
+| Tool | Use | Tips |
+|------|-----|------|
+| **Midjourney / DALL‑E 3 / Stable Diffusion** | Create original artwork, patterns, typography. | Use specific prompts (style, color palette, resolution). |
+| **Canva Pro / Adobe Express** | Layout text, add borders, convert images to PDF/PNG. | Templates speed up design; keep file sizes ≤ 10 MB for Etsy upload. |
+| **Prompt‑management spreadsheet** | Log prompts, versions, and results. | Enables reproducibility and quick iteration. |
+| **Quality‑control checklist** | Verify resolution (≥300 dpi for print), color mode (RGB → CMYK if needed), file format, and licensing. | Prevent returns/complaints. |
+
+### 3️⃣ Design & Produce the Printable Collection
+1. **Create a “core set”** – 10–15 designs
