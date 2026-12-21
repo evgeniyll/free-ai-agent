@@ -1,4 +1,8 @@
 // Chrome DevTools Protocol helper. Uses a WebSocket URL from Chrome.
+function sleep(ms: number): Promise<void> {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
 export class CdpClient {
   private ws: WebSocket | null = null;
   private id = 0;
@@ -31,19 +35,24 @@ export class CdpClient {
 
   async navigate(url: string): Promise<void> {
     await this.send("Page.navigate", { url });
+    await sleep(300 + Math.random() * 700);
   }
 
   async click(selector: string): Promise<void> {
-    // Evaluate a click in page context.
+    await sleep(100 + Math.random() * 300);
     await this.send("Runtime.evaluate", {
       expression: `document.querySelector(${JSON.stringify(selector)})?.click()`,
     });
   }
 
   async type(selector: string, text: string): Promise<void> {
-    await this.send("Runtime.evaluate", {
-      expression: `(() => { const el = document.querySelector(${JSON.stringify(selector)}); if (el) { el.value = ${JSON.stringify(text)}; el.dispatchEvent(new Event('input', {bubbles:true})); } })()`,
-    });
+    await sleep(100 + Math.random() * 200);
+    for (const ch of text) {
+      await this.send("Runtime.evaluate", {
+        expression: `(() => { const el = document.querySelector(${JSON.stringify(selector)}); if (el) { el.value += ${JSON.stringify(ch)}; el.dispatchEvent(new Event('input', {bubbles:true})); } })()`,
+      });
+      await sleep(30 + Math.random() * 90);
+    }
   }
 
   async screenshot(): Promise<string> {
