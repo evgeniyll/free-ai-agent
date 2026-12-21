@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "name": "To-Do List Manager",
+    "description": "An AI powered To-Do list app that automatically suggests tasks and deadlines based on user habits and productivity",
+    "task": "Build a To-Do list app with AI powered task suggestion"
+  },
+  {
+    "id": 2,
+    "name": "Personalized Meal Planner",
+    "description": "An AI powered meal planning app that generates personalized meal plans based on user dietary preferences and nutritional needs",
+    "task": "Build a meal planning app with AI powered recipe suggestion"
+  },
+  {
+    "id": 3,
+    "name": "Emotion Detection Chatbot",
+    "description": "An AI powered chatbot that detects and responds to user emotions in real-time",
+    "task": "Build an emotion detection chatbot with sentiment analysis"
+  },
+  {
+    "id": 4,
+    "name": "Language Translation Device",
+    "description": "An AI powered device that translates languages in real-time and provides cultural insights",
+    "task": "Build a language translation device with cultural insight feature"
+  },
+  {
+    "id": 5,
+    "name": "Personalized Career Coach",
+    "description": "An AI powered career guidance app that provides personalized career advice and education plans",
+    "task": "Build a career coaching app with AI powered career path suggestion"
+  },
+  {
+    "id": 6,
+    "name": "AI Powered Photo Editor",
+    "description": "An AI powered photo editing app that automatically enhances and edits user photos with AI",
+    "task": "Build a photo editing app with AI powered image enhancement"
+  },
+  {
+    "id": 7,
+    "name": "Smart Home Automation System",
+    "description": "An AI powered home automation system that learns and adapts to user habits and preferences",
+    "task": "Build a smart home automation system with AI powered automation"
+  },
+  {
+    "id": 8,
+    "name": "AI Powered Music Generation",
+    "description": "An AI powered music generation tool that creates personalized music based on user preferences",
+    "task": "Build a music generation tool with AI powered music suggestion"
+  },
+  {
+    "id": 9,
+    "name": "Personalized Travel Planner",
+    "description": "An AI powered travel planning app that generates personalized itineraries based on user preferences and interests",
+    "task": "Build a travel planning app with AI powered destination suggestion"
+  },
+  {
+    "id": 10,
+    "name": "AI Powered Financial Advisor",
+    "description": "An AI powered financial planning app that provides personalized financial advice and investment plans",
+    "task": "Build a financial planning app with AI powered investment suggestion"
+  },
+  {
+    "id": 11,
+    "name": "Smart Fitness Coach",
+    "description": "An AI powered fitness coach that provides personalized workout plans and nutrition advice based on user goals and preferences",
+    "task": "Build a fitness coaching app with AI powered workout suggestion"
+  },
+  {
+    "id": 12,
+    "name": "AI Powered Language Tutor",
+    "description": "An AI powered language learning app that provides personalized language lessons and practice plans",
+    "task": "Build a language learning app with AI powered language practice"
+  },
+  {
+    "id": 13,
+    "name": "Personalized Gift Recommendation",
+    "description": "An AI powered gift recommendation app that provides personalized gift ideas based on user preferences and interests",
+    "task": "Build a gift recommendation app with AI powered gift suggestion"
+  },
+  {
+    "id": 14,
+    "name": "AI Powered Social Media Manager",
+    "description": "An AI powered social media manager that automatically schedules and optimizes social media posts and engagement",
+    "task": "Build a social media manager with AI powered post suggestion"
+  },
+  {
+    "id": 15,
+    "name": "Personalized Health Coach",
+    "description": "An AI powered health coaching app that provides personalized health advice and wellness plans",
+    "task": "Build a health coaching app with AI powered health suggestion"
+  },
+  {
+    "id": 16,
+    "name": "AI Powered Event Planner",
+    "description": "An AI powered event planning app that generates personalized event plans and itineraries",
+    "task": "Build an event planning app with AI powered event suggestion"
+  },
+  {
+    "id": 17,
+    "name": "Smart Home Maintenance System",
+    "description": "An AI powered home maintenance system that learns and adapts to user habits and schedules maintenance tasks",
+    "task": "Build a home maintenance system with AI powered maintenance suggestion"
+  },
+  {
+    "id": 18,
+    "name": "AI Powered Art Generation",
+    "description": "An AI powered art generation tool that creates personalized art based on user preferences and styles",
+    "task": "Build a art generation tool with AI powered art suggestion"
+  },
+  {
+    "id": 19,
+    "name": "Personalized Beauty Advisor",
+    "description": "An AI powered beauty advisor that provides personalized beauty advice and product recommendations",
+    "task": "Build a beauty advisor app with AI powered product suggestion"
+  },
+  {
+    "id": 20,
+    "name": "AI Powered Job Search Assistant",
+    "description": "An AI powered job search assistant that provides personalized job search advice and resume building tools",
+    "task": "Build a job search assistant with AI powered job suggestion"
+  },
+  {
+    "id": 21,
+    "name": "Smart Inventory Management System",
+    "description": "An AI powered inventory management system that learns and adapts to user habits and preferences",
+    "task": "Build an inventory management system with AI powered inventory suggestion"
+  },
+  {
+    "id": 22,
+    "name": "AI Powered Real Estate Advisor",
+    "description": "An AI powered real estate advisor that provides personalized property advice and investment plans",
+    "task": "Build a real estate advisor app with AI powered property suggestion"
+  },
+  {
+    "id": 23,
+    "name": "Personalized Travel Companion",
+    "description": "An AI powered travel companion that provides personalized travel itineraries and recommendations",
+    "task": "Build a travel companion app with AI powered travel suggestion"
+  },
+  {
+    "id": 24,
+    "name": "AI Powered Education Platform",
+    "description": "An AI powered education platform that provides personalized learning plans and course recommendations",
+    "task": "Build an education platform with AI powered course suggestion"
+  },
+  {
+    "id": 25,
+    "name": "Smart Property Management System",
+    "description": "An AI powered property management system that learns and adapts to user habits and schedules maintenance tasks",
+    "task": "Build a property management system with AI powered maintenance suggestion"
+  },
+  {
+    "id": 26,
+    "name": "AI Powered Talent Scout",
+    "description": "An AI powered talent scout that provides personalized talent search advice and recruitment plans",
+    "task": "Build a talent scout app with AI powered talent suggestion"
+  },
+  {
+    "id": 27,
+    "name": "Personalized Event Calendar",
+    "description": "An AI powered event calendar that generates personalized event schedules and reminders",
+    "task": "Build an event calendar with AI powered event suggestion"
+  },
+  {
+    "id": 28,
+    "name": "AI Powered Stock Market Trader",
+    "description": "An AI powered stock market trader that provides personalized investment advice and trade suggestions",
+    "task": "Build a stock market trader app with AI powered investment suggestion"
+  },
+  {
+    "id": 29,
+    "name": "Smart Customer Service Chatbot",
+    "description": "An AI powered customer service chatbot that provides personalized customer support and resolution plans",
+    "task": "Build a customer service chatbot with AI powered resolution suggestion"
+  },
+  {
+    "id": 30,
+    "name": "Personalized Career Development Coach",
+    "description": "An AI powered career development coach that provides personalized career advice and development plans",
+    "task": "Build a career development coach app with AI powered career suggestion"
+  }
+]
