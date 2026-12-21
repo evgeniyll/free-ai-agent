@@ -95,6 +95,20 @@ def c_zai():
                       {"model": "glm-4.7-flash", "messages": [{"role": "user", "content": "Say OK"}], "max_tokens": 5})
     return status == 200, "HTTP {}".format(status)
 
+def c_nvidia():
+    key = os.environ.get("NVIDIA_API_KEY")
+    if not key:
+        return False, "no key (NVIDIA_API_KEY)"
+    status, raw = post("https://integrate.api.nvidia.com/v1/chat/completions",
+                      {"Authorization": "Bearer " + key, "Content-Type": "application/json"},
+                      {"model": "z-ai/glm-5.3-flash", "messages": [{"role": "user", "content": "Say OK"}], "max_tokens": 5})
+    return status == 200, "HTTP {}".format(status)
+
+def c_grexlabs():
+    status, raw = post("https://www.grexlabs.in/api/v1/chat/completions", {"Content-Type": "application/json"},
+                      {"model": "auto:free", "messages": [{"role": "user", "content": "Say OK"}], "max_tokens": 5})
+    return status == 200, "HTTP {}".format(status)
+
 
 def c_freemodel():
     key = os.environ.get("FREEMODEL_API_KEY")
@@ -135,6 +149,8 @@ def main():
     results.append(check("Groq", c_groq))
     results.append(check("Google Gemini", c_gemini))
     results.append(check("Z.AI (GLM)", c_zai))
+    results.append(check("NVIDIA NIM", c_nvidia))
+    results.append(check("GrexLabs (keyless)", c_grexlabs))
     results.append(check("FreeModel.in", c_freemodel))
 
     # collect free model ids

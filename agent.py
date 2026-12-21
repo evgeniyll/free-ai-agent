@@ -295,13 +295,63 @@ def provider_zai(prompt, model):
     raise last or RuntimeError("all Z.AI keys failed")
 
 
+def nvidia_keys():
+    keys = []
+    v = os.environ.get("NVIDIA_API_KEYS") or os.environ.get("NVIDIA_API_KEY")
+    if v:
+        keys.extend([k.strip() for k in v.split(",") if k.strip()])
+    try:
+        p = os.path.join(os.path.expanduser("~"), ".free-agent", "nvidia_keys.txt")
+        if os.path.exists(p):
+            with open(p) as f:
+                keys.extend([l.strip() for l in f if l.strip()])
+    except Exception:
+        pass
+    out, seen = [], set()
+    for k in keys:
+        if k not in seen:
+            seen.add(k); out.append(k)
+    return out
+
+
+def provider_nvidia(prompt, model):
+    keys = nvidia_keys()
+    if not keys:
+        raise RuntimeError("no NVIDIA keys (set NVIDIA_API_KEY, free at build.nvidia.com)")
+    last = None
+    for key in keys:
+        try:
+            url = "https://integrate.api.nvidia.com/v1/chat/completions"
+            headers = {"Authorization": "Bearer " + key, "Content-Type": "application/json"}
+            body = {"model": model, "messages": [{"role": "user", "content": prompt}], "max_tokens": 512}
+            status, raw = http_post(url, headers, body)
+            ans = parse_answer(raw)
+            if ans:
+                return ans
+        except Exception as e:
+            last = e
+            continue
+    raise last or RuntimeError("all NVIDIA keys failed")
+
+
+def provider_grexlabs(prompt, model):
+    # Keyless free endpoint (no key, no signup). Chinese models: glm, kimi, deepseek, ernie, ling.
+    url = "https://www.grexlabs.in/api/v1/chat/completions"
+    headers = {"Content-Type": "application/json"}
+    body = {"model": model, "messages": [{"role": "user", "content": prompt}], "max_tokens": 512}
+    status, raw = http_post(url, headers, body)
+    return parse_answer(raw)
+
+
 PROVIDERS = [
     ("freemodel", provider_freemodel, "gpt-6.2-astra"),
     ("gemini", provider_gemini, "gemini-3.5-flash"),
     ("github-models", provider_github_models, "openai/gpt-4.1"),
     ("openrouter", provider_openrouter, "deepseek/deepseek-r1:free"),
     ("groq", provider_groq, "openai/gpt-oss-120b"),
+    ("nvidia-nim", provider_nvidia, "z-ai/glm-5.3-flash"),
     ("zai-glm", provider_zai, "glm-4.7-flash"),
+    ("grexlabs", provider_grexlabs, "zhipu/glm-5.3:free"),
     ("llm7", provider_llm7, "gpt-oss:20b"),
     ("pollinations", provider_pollinations, "openai"),
 ]
@@ -310,9 +360,11 @@ FALLBACKS = {
     "freemodel": ["gpt-6-luna", "grok-4.7", "claude-haiku-5.5", "glm-5.3-flash", "deepseek-v4.1-flash-1017"],
     "gemini": ["gemini-2.5-pro", "gemini-2.5-flash", "gemini-3.6-flash", "gemini-3.7-flash", "gemini-3.8-flash"],
     "github-models": ["openai/o4-mini", "openai/gpt-4o", "meta/Llama-4-Scout-17B-16E-Instruct", "deepseek/DeepSeek-V3-0324"],
-    "openrouter": ["meta-llama/llama-3.3-70b-instruct:free", "qwen/qwen-2.5-72b-instruct:free", "google/gemini-2.0-flash-exp:free"],
+    "openrouter": ["meta-llama/llama-3.3-70b-instruct:free", "qwen/qwen-2.5-72b-instruct:free", "google/gemini-2.0-flash-exp:free", "z-ai/glm-4.5-air:free"],
     "groq": ["llama-3.3-70b-versatile", "qwen/qwen3.8-27b"],
+    "nvidia-nim": ["minimaxai/minimax-m3.1-flash", "deepseek-ai/deepseek-v4.1-flash", "nvidia/nemotron-3.5-super-vl-120b-a12b"],
     "zai-glm": ["glm-4.5-flash", "glm-4.6v-flash"],
+    "grexlabs": ["moonshotai/kimi-k4:free", "deepseek/deepseek-v4:free", "deepseek/deepseek-r2:free", "baidu/ernie-5.5-flash-preview:free", "inclusionai/ling-3.2-flash:free", "auto:free"],
     "llm7": ["gemma4:31b", "mistral-Nemo-Instruct-2407"],
     "pollinations": ["openai-fast"],
 }

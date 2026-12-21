@@ -8,7 +8,7 @@ on:
         required: true
         type: string
       provider:
-        description: "Provider: auto or one of github-models,groq,gemini,llm7,pollinations"
+        description: "Provider: auto or one of github-models,groq,gemini,nvidia-nim,zai-glm,grexlabs,llm7,freemodel,pollinations"
         required: false
         default: "auto"
         type: string
@@ -30,6 +30,7 @@ jobs:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           ZAI_API_KEY: ${{ secrets.ZAI_API_KEY }}
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
           FREEMODEL_API_KEY: ${{ secrets.FREEMODEL_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
         run: |
