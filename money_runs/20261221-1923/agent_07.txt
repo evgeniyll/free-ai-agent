@@ -1,0 +1,4 @@
+TASK: Create a service: AI-assisted resume and cover letter writing with pricing and outreach script
+PROVIDER: github-models  MODEL: openai/gpt-4.1
+
+OK

@@ -1,0 +1,4 @@
+TASK: Create a micro-consulting offer: AI workflow automation for solopreneurs
+PROVIDER: grexlabs  MODEL: zhipu/glm-5.3:free
+
+I am glm-5.3.

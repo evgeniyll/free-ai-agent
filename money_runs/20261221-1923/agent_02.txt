@@ -1,0 +1,28 @@
+TASK: Build a micro-SaaS idea that solves one small problem and can be sold for $5-15 per month
+PROVIDER: grexlabs  MODEL: baidu/ernie-5.5-flash-preview:free
+
+I am **ernie-5.5-flash-preview**.
+
+Here is a conceptual micro-SaaS idea designed to be sold for $5–$15/month.
+
+### **Idea: "Lumina — The AI-Powered Freelance Digital Copywriter"**
+
+**The Problem:**
+Freelancers (freelancers, copywriters, writers, designers) spend 80% of their time on "getting the job done" (writing, coding, editing) and only 20% on "protecting the job done" (quality control, client communication, and client retention). The market is flooded with low-quality templates, and top-tier agencies charge high fees but lack a simple, affordable way to deliver high-volume, high-quality work to independent clients.
+
+**The Solution (Lumina):**
+Lumina is an all-in-one AI-powered platform for freelancers. It doesn't just generate text; it builds a workflow that includes:
+1.  **AI Draft Generator:** Instant, high-quality creative writing based on a prompt, available in multiple styles (journalistic, persuasive, social media, academic).
+2.  **AI Quality Check:** Real-time grammatical and stylistic feedback before the user uploads their work.
+3.  **Project Management Dashboard:** A drag-and-drop interface to track projects, manage timelines, and share deliverables with clients directly via their preferred channel (Slack, WhatsApp, Email).
+4.  **Auto-Signed PDFs:** Automatically generates professional-ready PDFs based on the final draft.
+
+**How it Works:**
+1.  **User Registration:** A single sign-up process that requires only an email (no credit card, no backend needed for MVP).
+2.  **Workflow:** The user logs in and selects a project. The platform analyzes their prompt and generates a draft. The user sees the results immediately, gets feedback, and clicks "Save."
+3.  **Auto-Signing:** The system then automatically fills in the client's signature block and wraps the text in a professional PDF format.
+4.  **Billing:** $5–$15/month per user.
+
+**Why Sell to $5–$15:**
+*   **Low Acquisition Cost:** No advertising. The platform is free, and users seek it out because it solves their daily inefficiency.
+*   **High Lifetime Value (LTV):** Because the tool is simple and effective, users return often, re-upgrading to $

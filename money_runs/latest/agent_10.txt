@@ -1,0 +1,4 @@
+TASK: Create a plan to sell AI-generated logos and branding kits on marketplaces
+PROVIDER: github-models  MODEL: openai/gpt-4.1
+
+OK

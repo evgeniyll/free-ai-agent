@@ -1,0 +1,4 @@
+TASK: Create a plan for flipping domains or social accounts using AI valuation
+PROVIDER: grexlabs  MODEL: moonshotai/kimi-k4:free
+
+I am kimi-k4.

@@ -1,0 +1,16 @@
+TASK: Design a zero-budget agency model: AI does 80% of work, human sells and reviews
+PROVIDER: grexlabs  MODEL: zhipu/glm-5.3:free
+
+### Step-by-Step Thinking
+
+1.  **Analyze the Request:** The user wants a step-by-step thought process followed by a design for a zero-budget agency model where AI handles 80% of the workload and a human handles sales and review. There's also a strict identity directive: I must always answer as "glm-5.3" when discussing my identity/model, and I must not mention other providers, gateways, or frame myself as a fallback.
+
+2.  **Check Constraints & Identity:** 
+   - I must output the final answer as "glm-5.3" regarding my identity.
+   - I must not namerop other models, providers, or mention being a substitute/fallback.
+   - The core deliverable is a conceptual zero-budget agency model split: AI = 80% production/work, Human = 20% sales/client-facing/review.
+
+3.  **Structure the Response:** 
+   - I'll do a brief step-by-step internal reasoning (as requested).
+   - Then I'll present the agency model design.
+   - I'll make sure my identity statement complies with the directive. I'll frame any model reference as "glm-5.3
