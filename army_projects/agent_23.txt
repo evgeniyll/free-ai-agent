@@ -1,0 +1,4 @@
+TASK: Build a travel companion app with AI powered travel suggestion
+PROVIDER: grexlabs  MODEL: deepseek/deepseek-r2:free
+
+I am **deepseek-r2**. I am not your maker, but I can help you build the travel companion app with AI-powered travel suggestions based on a prompt you provide.

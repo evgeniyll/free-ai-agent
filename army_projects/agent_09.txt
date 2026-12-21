@@ -1,0 +1,4 @@
+TASK: Build a travel planning app with AI powered destination suggestion
+PROVIDER: github-models  MODEL: openai/gpt-4.1
+
+OK

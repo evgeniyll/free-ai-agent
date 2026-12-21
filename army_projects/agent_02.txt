@@ -1,0 +1,4 @@
+TASK: Build a meal planning app with AI powered recipe suggestion
+PROVIDER: grexlabs  MODEL: deepseek/deepseek-v4:free
+
+deepseek-v4

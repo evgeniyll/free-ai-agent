@@ -1,0 +1,4 @@
+TASK: Build a social media manager with AI powered post suggestion
+PROVIDER: grexlabs  MODEL: deepseek/deepseek-v4:free
+
+I'll build a comprehensive Social Media Manager with AI-powered post suggestions. Let me start by exploring the project structure.

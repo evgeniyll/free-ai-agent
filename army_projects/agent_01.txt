@@ -1,0 +1,105 @@
+TASK: Build a To-Do list app with AI powered task suggestion
+PROVIDER: grexlabs  MODEL: deepseek/deepseek-r2:free
+
+Here's a step-by-step guide to building a To-Do list app with AI-powered task suggestion:
+
+**App Requirements**
+
+1. User authentication and authorization
+2. Task creation and management (add, edit, delete)
+3. AI-powered task suggestion feature
+4. Task prioritization and categorization
+4. Mobile and web compatibility
+
+**Technical Requirements**
+
+1. Frontend: Build the app using React Native for mobile and web development
+2. Backend: Use Node.js with Express.js as the server-side framework
+3. Database: Choose a NoSQL database like MongoDB or Couchbase
+4. AI/ML: Employ a machine learning model like TensorFlow or PyTorch for task suggestion
+
+**Step 1: User Authentication and Authorization**
+
+1. Implement user authentication using a library like Okta or Auth0
+2. Create user profiles and store user credentials securely
+3. Use a token-based authentication system for secure access
+
+**Step 2: Task Creation and Management**
+
+1. Create a task model with attributes like title, description, due date, and priority
+2. Implement CRUD (Create, Read, Update, Delete) operations for tasks
+3. Store tasks in a NoSQL database for easy querying and retrieval
+
+**Step 3: AI-Powered Task Suggestion**
+
+1. Collect user behavior data (e.g., task completion history, task frequency) from the app
+2. Preprocess data and prepare it for model training
+3. Train an AI model using a library like TensorFlow or PyTorch
+4. Integrate the model with the app to suggest tasks based on user behavior and interests
+
+**Step 4: Task Prioritization and Categorization**
+
+1. Implement a task prioritization system using algorithms like the Eisenhower Matrix
+2. Categorize tasks into predefined categories (e.g., work, personal, leisure)
+3. Integrate task prioritization and categorization with the AI model
+
+**Step 5: Mobile and Web Compatibility**
+
+1. Build a mobile app using React Native for iOS and Android
+2. Develop a web app using React and Node.js
+3. Implement responsive design for seamless user experience across devices
+
+**Step 6: AI/ML Model Integration**
+
+1. Integrate the trained AI model with the app
+2. Use APIs to communicate between the app and the AI model
+3. Implement model updates and retraining for improved accuracy and relevance
+
+**Example Use Cases**
+
+1. User "John" has a task "Finish project report" which is due tomorrow. The AI model suggests that he also needs to "Meet with client" and "Send draft to editor" due to his past behavior of frequently meeting with clients and sending drafts to editors.
+2. User "Emily" has a task "Plan weekend trip" which is categorized as personal. The AI model suggests that she also needs to "Book flights" and "Check weather forecast" due to her interest in planning and traveling.
+
+**Example Code**
+
+Here's some sample code for task creation and management in Node.js and MongoDB:
+```javascript
+// Task model
+const taskSchema = new Schema({
+  title: String,
+  description: String,
+  dueDate: Date,
+  priority: Number,
+});
+
+// Task creation endpoint
+app.post('/tasks', (req, res) => {
+  const task = new Task(req.body);
+  return res.json(task.save());
+});
+
+// Task retrieval endpoint
+app.get('/tasks', (req, res) => {
+  return res.json(Task.find().exec());
+});
+```
+And here's some sample code for AI model integration using TensorFlow and React Native:
+```javascript
+// AI model integration
+import { TensorFlow } from 'tensorflow';
+
+// Load trained model
+const model = new TensorFlow('model.json');
+
+// Get user behavior data
+const userBehavior = getBehaviorData();
+
+// Get task suggestion from AI model
+const suggestedTasks = model.predict(userBehavior);
+
+// Integrate with app
+const suggestedTasks = suggestedTasks.map((task) => {
+  return { title: task.title, description: task.description };
+});
+```
+This is just a basic example of how you can build a To-Do list app with AI-powered task suggestion. You'll need to extend and modify this code to fit your specific requirements and needs.

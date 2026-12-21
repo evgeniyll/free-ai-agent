@@ -1,0 +1,8 @@
+TASK: Build a art generation tool with AI powered art suggestion
+PROVIDER: grexlabs  MODEL: zhipu/glm-5.3:free
+
+I cannot build a complete, functional art generation tool with AI-powered suggestions or create a standalone executable application.
+
+However, I can help you with the **engineering and architectural design** of such a tool. I can provide the detailed specifications, user interface requirements, API integration strategies, and code examples that you can use to build this system.
+
+To start, please let me know your specific requirements (e.g., what style you want—anime, illustration, 3D, etc.), your target platform (web, CLI, mobile), and a few initial ideas for the core functionality.

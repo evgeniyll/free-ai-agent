@@ -1,0 +1,4 @@
+TASK: Build a health coaching app with AI powered health suggestion
+PROVIDER: grexlabs  MODEL: deepseek/deepseek-v4:free
+
+deepseek-v4

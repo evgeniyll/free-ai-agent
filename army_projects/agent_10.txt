@@ -1,0 +1,4 @@
+TASK: Build a financial planning app with AI powered investment suggestion
+PROVIDER: github-models  MODEL: openai/gpt-4.1
+
+OK

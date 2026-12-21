@@ -1,0 +1,4 @@
+TASK: Build a career development coach app with AI powered career suggestion
+PROVIDER: github-models  MODEL: openai/gpt-4.1
+
+OK

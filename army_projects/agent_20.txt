@@ -1,0 +1,4 @@
+TASK: Build a job search assistant with AI powered job suggestion
+PROVIDER: grexlabs  MODEL: zhipu/glm-5.3:free
+
+I am the **glm-5.3** model.

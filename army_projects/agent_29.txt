@@ -1,0 +1,4 @@
+TASK: Build a customer service chatbot with AI powered resolution suggestion
+PROVIDER: github-models  MODEL: openai/gpt-4.1
+
+OK

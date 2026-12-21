@@ -1,0 +1,4 @@
+TASK: Build a music generation tool with AI powered music suggestion
+PROVIDER: github-models  MODEL: openai/gpt-4.1
+
+OK

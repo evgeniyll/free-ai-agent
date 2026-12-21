@@ -1,0 +1,63 @@
+TASK: Build a real estate advisor app with AI powered property suggestion
+PROVIDER: grexlabs  MODEL: baidu/ernie-5.5-flash-preview:free
+
+Here's a comprehensive design for a real estate advisor app with AI-powered property suggestions:
+
+**App Name:** Ernie (as we are the model "ernie-5.5-flash-preview")
+
+**Tagline:** Your Personalized Property Advisor
+
+**Core Features:**
+
+1. **User Registration**: Users can create an account by providing basic information (name, email, phone number, etc.)
+2. **Property Preferences**: Users can input their property preferences (budget, location, type of property, etc.)
+3. **AI-Powered Suggestion Engine**: Ernie's AI algorithm will analyze user preferences and suggest properties that match their criteria
+4. **Property Search**: Users can search for properties by location, price, type, and other criteria
+5. **Virtual Property Tours**: Users can explore properties virtually using 3D and 360° views
+6. **Property Comparison**: Users can compare properties side-by-side based on their preferences
+7. **Recommendations**: Ernie will provide personalized property recommendations based on users' preferences
+8. **User Reviews**: Users can review and rate properties they've visited or considered
+9. **Notifications**: Ernie will send notifications to users when new properties match their preferences or when properties they've shown interest in are listed for sale
+
+**AI-Powered Property Suggestion Engine:**
+
+1. **Data Collection**: Ernie will collect data on user preferences, property listings, and market trends
+2. **Natural Language Processing (NLP)**: Ernie's AI will analyze user input and property descriptions to understand their preferences and needs
+3. **Machine Learning (ML)**: Ernie's AI will use ML algorithms to learn from user behavior, property listings, and market trends to improve property suggestions over time
+4. **Recommendation Generation**: Ernie's AI will generate personalized property recommendations based on user preferences
+
+**User Interface:**
+
+1. **Home Screen**: Users can access their profile, property preferences, and property search features from the home screen
+2. **Property Search**: Users can search for properties by location, price, type, and other criteria
+3. **Property Details**: Users can view property details, including photos, descriptions, and virtual property tours
+4. **Property Comparison**: Users can compare properties side-by-side based on their preferences
+5. **User Reviews**: Users can review and rate properties they've visited or considered
+6. **Notifications**: Ernie will send notifications to users when new properties match their preferences or when properties they've shown interest in are listed for sale
+
+**Data Collection and Integration:**
+
+1. **Property Listings**: Ernie will integrate with popular property listing websites and databases to access a wide range of properties
+2. **Market Trends**: Ernie will analyze market trends and property sales data to provide users with up-to-date information
+3. **User Behavior**: Ernie will collect user behavior data to improve the AI-powered property suggestion engine
+
+**Security and Privacy:**
+
+1. **User Data Encryption**: Ernie will encrypt user data to ensure confidentiality and security
+2. **Data Access Controls**: Ernie will implement access controls to prevent unauthorized access to user data
+3. **Compliance with GDPR and CCPA**: Ernie will comply with GDPR and CCPA regulations to ensure user data protection
+
+**Development Framework:**
+
+1. **Flutter**: Ernie will be built using Flutter, a popular and efficient cross-platform development framework
+2. **Python**: Ernie's AI-powered property suggestion engine will be built using Python, a versatile and widely-used programming language
+3. **Docker**: Ernie will use Docker for containerization and deployment
+
+**Testing and Quality Assurance:**
+
+1. **Unit Testing**: Ernie will undergo unit testing to ensure individual components function as intended
+2. **Integration Testing**: Ernie's integration testing will ensure smooth interactions between components
+3. **System Testing**: Ernie's system testing will simulate real-world scenarios to identify and address bugs
+4. **User Acceptance Testing (UAT)**: Ernie will undergo UAT to ensure the app meets user requirements and expectations
+
+By following this design, Ernie will become a powerful and user-friendly real estate advisor app that provides personalized property suggestions to users based on their preferences and needs.

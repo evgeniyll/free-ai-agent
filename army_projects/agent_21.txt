@@ -1,0 +1,4 @@
+TASK: Build an inventory management system with AI powered inventory suggestion
+PROVIDER: grexlabs  MODEL: zhipu/glm-5.3:free
+
+glm-5.3

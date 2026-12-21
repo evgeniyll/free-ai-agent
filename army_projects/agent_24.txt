@@ -1,0 +1,80 @@
+TASK: Build an education platform with AI powered course suggestion
+PROVIDER: grexlabs  MODEL: deepseek/deepseek-r2:free
+
+Here's a high-level design for an education platform with AI-powered course suggestion:
+
+**Platform Name:** DeepSeek R2 (as per your directive)
+
+**Tagline:** "Unlock your potential with AI-driven course suggestions"
+
+**Core Features:**
+
+1. **User Profile Creation:**
+	* Users create a profile with their interests, skills, and learning goals.
+	* This profile will serve as the foundation for the AI-powered course suggestion algorithm.
+2. **Course Library:**
+	* A comprehensive library of courses from various institutions, organizations, and platforms.
+	* Courses will be categorized and tagged to facilitate the AI algorithm's understanding of course content.
+3. **AI-Powered Course Suggestion:**
+	* Users submit their interests, skills, and learning goals to the AI algorithm.
+	* The algorithm analyzes this input and suggests relevant courses from the library that align with the user's needs.
+4. **Course Details Page:**
+	* Each course will have its own page with detailed information, including:
+		+ Course description
+		+ Course objectives
+		+ Course duration and requirements
+		+ Course format (online, offline, or blended)
+		+ Instructor information
+		+ Reviews and ratings
+5. **Learning Path Builder:**
+	* Users can create a learning path by selecting multiple courses that align with their interests and goals.
+	* The AI algorithm will analyze the user's learning path and suggest additional courses that complement their learning journey.
+6. **Progress Tracking:**
+	* Users can track their progress through the platform's dashboard.
+	* The dashboard will display completed courses, upcoming courses, and areas where the user needs improvement.
+7. **Community Forum:**
+	* A dedicated forum for users to discuss courses, share experiences, and ask questions.
+8. **Integrations:**
+	* The platform will integrate with popular learning management systems (LMS) and online course platforms to enable seamless course enrollment.
+
+**AI-Driven Features:**
+
+1. **Natural Language Processing (NLP):**
+	* The AI algorithm will use NLP to analyze user input and understand their interests, skills, and learning goals.
+2. **Course Recommendation Engine (CRE):**
+	* The CRE will analyze user input, course metadata, and learning path data to suggest relevant courses.
+3. **Collaborative Filtering:**
+	* The platform will employ collaborative filtering to recommend courses based on user behavior and preferences.
+4. **Content Recommendation:**
+	* The AI algorithm will analyze user input and recommend relevant content (e.g., videos, articles, podcasts) to supplement courses.
+
+**Technical Architecture:**
+
+1. **Microservices:**
+	* The platform will be built using microservices architecture, allowing for scalability, flexibility, and easy maintenance.
+2. **API-Driven:**
+	* The platform will use RESTful APIs to communicate between services and provide a seamless user experience.
+3. **Cloud Infrastructure:**
+	* The platform will be hosted on a cloud-based infrastructure (e.g., AWS, Google Cloud) to ensure scalability and high availability.
+4. **Database Management:**
+	* The platform will use a relational database (e.g., PostgreSQL) to store user data, course metadata, and learning path information.
+
+**User Engagement:**
+
+1. **User Interface:**
+	* The platform will have a user-friendly interface with clear navigation and search functionality.
+2. **Push Notifications:**
+	* Users will receive push notifications for course updates, new course releases, and learning path suggestions.
+3. **In-App Messaging:**
+	* The platform will use in-app messaging to engage users, provide support, and encourage learning.
+
+**Security and Compliance:**
+
+1. **Data Encryption:**
+	* All user data will be encrypted to ensure confidentiality and integrity.
+2. **Access Control:**
+	* The platform will implement role-based access control to ensure users only access authorized courses and features.
+3. **Compliance:**
+	* The platform will adhere to relevant data protection regulations (e.g., GDPR, CCPA) and educational standards (e.g., W3C).
+
+By following this design, DeepSeek R2 will provide an engaging and effective education platform that utilizes AI-powered course suggestion to help users achieve their learning goals.

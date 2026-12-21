@@ -1,0 +1,4 @@
+TASK: Build a beauty advisor app with AI powered product suggestion
+PROVIDER: grexlabs  MODEL: zhipu/glm-5.3:free
+
+glm-5.3
