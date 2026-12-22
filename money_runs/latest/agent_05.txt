@@ -1,4 +1,4 @@
 TASK: Plan an affiliate marketing niche site powered by AI content with a 30-day traffic plan
-PROVIDER: grexlabs  MODEL: inclusionai/ling-3.2-flash:free
+PROVIDER: github-models  MODEL: openai/gpt-4.1
 
-ling-3.2-flash
+OK

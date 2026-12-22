@@ -1,0 +1,4 @@
+TASK: Design a newsletter business using AI research and curation with a growth plan
+PROVIDER: github-models  MODEL: openai/gpt-4.1
+
+OK

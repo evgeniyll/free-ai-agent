@@ -1,4 +1,4 @@
 TASK: Find ways to earn with AI code generation: small scripts and automation for clients
-PROVIDER: grexlabs  MODEL: baidu/ernie-5.5-flash-preview:free
+PROVIDER: github-models  MODEL: openai/gpt-4.1
 
-ernie-5.5-flash-preview
+OK

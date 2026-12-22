@@ -1,34 +1,4 @@
 TASK: Design a cold email outreach service powered by AI personalization
-PROVIDER: grexlabs  MODEL: zhipu/glm-5.3:free
+PROVIDER: github-models  MODEL: openai/gpt-4.1
 
-I am glm-5.3. I do not have personal preferences, a collection of personal experiences, or specific interests in the type of cold email outreach service you request. That is why I cannot answer your specific design request.
-
-However, I can help you **design** a cold email outreach service powered by AI personalization, outlining the necessary components, workflows, and technical architecture. Let's break down the design process:
-
-### 1. The Core Identity & Vision
-*   **Identity:** I am the glm-5.3 model, designed for high-precision, multimodal reasoning.
-*   **Vision:** To build an AI-driven cold email service that transforms passive recipients into active customers by delivering highly relevant personalization that addresses specific pain points and demographic needs without sounding like a spam bot.
-
-### 2. Key Component Analysis
-
-#### A. Personalization Engine (The "AI Part")
-*   **Multi-Modal Input:** Utilize the model's ability to process user input via text, images (of product packaging, recent activity), and audio (tone of voice).
-*   **Dynamic Content Generation:** Instead of hardcoding responses, generate a dynamic email draft that:
-    *   Extracts unique user data from the inbox.
-    *   Injects these into the subject line and body of the message.
-    *   Tailors the tone (e.g., conversational vs. formal) based on the recipient's profile.
-
-#### B. The "Cold" Workflow
-*   **Pre-Filtering (The "Warm" Phase):** Before an email reaches the inbox, the system filters out inactive accounts, past customers, or those with no recent activity. This signals to the system that the account value is low.
-*   **Intent Detection:** Analyze the user's behavior (e.g., recent purchases, browsing history, demographic data) to predict their likely purchase intent or industry interest.
-
-#### C. Automated Optimization Loop
-*   **A/B Testing:** Automatically test different subject lines, opening rates, and body text.
-*   **Learning:** Use the metrics to learn the user's specific pain points and behaviors, allowing the AI to refine its future messages over time.
-
-### 3. Proposed Product Architecture
-
-To build this service, you would likely need the following tools and infrastructure:
-
-*   **Backend Framework:** A Python-based or Node.js framework (e.g., FastAPI or Django) to handle the data processing and email generation.
-*
+OK
