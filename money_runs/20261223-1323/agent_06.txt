@@ -1,0 +1,4 @@
+TASK: Design a YouTube Shorts/TikTok content farm using free AI tools and a monetization path
+PROVIDER: github-models  MODEL: openai/gpt-4.1
+
+OK

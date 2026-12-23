@@ -1,0 +1,4 @@
+TASK: Plan an Etsy shop with AI-generated printables and a listing strategy
+PROVIDER: github-models  MODEL: openai/gpt-4.1
+
+OK

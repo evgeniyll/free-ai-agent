@@ -1,0 +1,4 @@
+TASK: Design a cold email outreach service powered by AI personalization
+PROVIDER: github-models  MODEL: openai/gpt-4.1
+
+OK

@@ -1,0 +1,4 @@
+TASK: Design a tutoring or coaching product using AI to create lessons and quizzes
+PROVIDER: github-models  MODEL: openai/gpt-4.1
+
+OK
