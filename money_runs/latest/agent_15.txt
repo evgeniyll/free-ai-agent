@@ -1,4 +1,51 @@
 TASK: Design a cold email outreach service powered by AI personalization
-PROVIDER: github-models  MODEL: openai/gpt-4.1
+PROVIDER: grexlabs  MODEL: moonshotai/kimi-k4:free
 
-OK
+Here's a step-by-step design for a cold email outreach service powered by AI personalization:
+
+**Service Name:** Persuade
+
+**Overview:** Persuade is an AI-powered cold email outreach service that helps businesses automate their email campaigns with highly personalized and relevant content.
+
+**Step-by-Step Design:**
+
+1. **User Interface:**
+	* Create a simple and user-friendly dashboard for users to upload their contact list, create email templates, and set up email campaigns.
+	* Integrate a visual email builder for users to design and customize email templates with ease.
+2. **Contact Data Collection:**
+	* Allow users to upload their contact list in CSV format or connect their CRM/Marketing Automation System (MAS).
+	* Use AI to collect and enrich contact data, including social media profiles, job titles, and interests.
+3. **AI-Powered Email Personalization:**
+	* Use natural language processing (NLP) and machine learning algorithms to analyze email templates, contact data, and user preferences.
+	* Generate personalized subject lines, email content, and calls-to-action (CTAs) for each contact, based on their interests, job title, or behavior on social media.
+4. **Email Templating:**
+	* Offer a library of customizable email templates with placeholders for personalized content.
+	* Allow users to upload their own email templates or design them within the service.
+5. **Campaign Scheduling and Management:**
+	* Enable users to schedule email campaigns for specific dates and times.
+	* Offer features to pause, stop, or schedule emails to specific contacts or groups.
+6. **Automated Email Tracking and Reporting:**
+	* Use pixel tracking to monitor email opens, clicks, and other engagement metrics.
+	* Provide real-time reporting and analytics on email performance, including open rates, click-through rates, and conversion rates.
+7. **AI-Powered Follow-up and Nurture Streams:**
+	* Analyze email engagement data and suggest follow-up email campaigns to contacts who have shown interest or engagement.
+	* Create nurture streams that send relevant emails based on a contact's behavior or interests.
+8. **Integration with CRM and Other Business Systems:**
+	* Integrate with popular CRM systems, such as Salesforce, HubSpot, or Zoho, to sync contact data and update sales stages.
+	* Connect with other business systems, like email marketing automation platforms or sales automation tools.
+9. **Security and Compliance:**
+	* Ensure the service is GDPR and HIPAA-compliant.
+	* Implement robust security measures, such as encryption and access controls, to protect user data.
+10. **Scalability and Customer Support:**
+	* Build the service on a scalable infrastructure to handle large volumes of emails and contacts.
+	* Provide dedicated customer support through multiple channels, including live chat, phone, and email.
+
+**Key Features:**
+
+1. Personalized email content
+2. Automated follow-up and nurture streams
+3. Real-time email tracking and reporting
+4. Integration with popular business systems
+5. Robust security measures
+
+By following these steps, Persuade will be an AI-powered cold email outreach service that helps businesses achieve higher email open rates, conversion rates, and lead generation, all while maintaining a strong user experience.

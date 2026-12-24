@@ -1,0 +1,79 @@
+TASK: Create a service: AI-assisted resume and cover letter writing with pricing and outreach script
+PROVIDER: grexlabs  MODEL: auto:free
+
+Here's a step-by-step guide to creating a service for AI-assisted resume and cover letter writing with pricing and outreach script:
+
+**Service Name:** ResumeGenius (or any other name you prefer)
+
+**Tagline:** "Revolutionize your job search with expert AI-assisted resume and cover letter writing services"
+
+**Target Audience:**
+
+* Job seekers looking for a professional edge in the job market
+* Recent graduates or career changers seeking to boost their career prospects
+* Professionals seeking to update their resumes and cover letters for career advancement
+
+**Pricing:**
+
+* Basic Resume: $99 (standard resume with 2-3 pages)
+* Advanced Resume: $199 (comprehensive resume with 4-5 pages)
+* Premium Resume: $299 (detailed resume with 6-7 pages)
+* Cover Letter Package: $99 (standard cover letter with one-page template)
+* Career Package: $499 (Resume + Cover Letter + Career Coaching Session)
+
+**Pricing Structure:**
+
+1. Create a basic version of the service with a one-time fee
+2. Offer upgrades and add-ons for advanced features (e.g., LinkedIn optimization, career coaching, executive summaries)
+3. Provide discounts for students, non-profit organizations, or referrals
+
+**Service Description:**
+
+1. **Resume Writing Service:**
+	* AI-powered resume writing with personalized templates and language suggestions
+	* Tailor-made resume design and formatting to highlight the client's skills and experience
+	* In-person or online consultations to refine the client's resume
+
+2. **Cover Letter Writing Service:**
+	* AI-assisted cover letter writing with tailored responses to job postings
+	* Customized opening and closing paragraphs with compelling introductions and conclusions
+	* Career coaching to ensure the cover letter aligns with the client's long-term career goals
+
+**AI-powered Resume Writing Tool:**
+
+1. **Resume Template Library:** Develop a library of AI-powered resume templates in various industries and formats
+2. **Keyword Extraction:** Utilize natural language processing (NLP) to extract relevant keywords from job postings and industry databases
+3. **Resume Optimization:** Use machine learning algorithms to suggest resume content and structure improvements
+
+**Pricing Script:**
+
+**Introduction:**
+"Are you tired of writing the perfect resume and cover letter but struggling to convey your unique value proposition? Our AI-assisted resume and cover letter writing service is here to revolutionize your job search!"
+
+**Basic Resume:**
+"Get started with our basic resume package for $99. Our AI-powered tool will help you craft a comprehensive resume with 2-3 pages, tailored to your industry and experience."
+
+**Advanced Resume:**
+"Elevate your career with our advanced resume package for $199. Our team will guide you through a comprehensive resume-building process, highlighting your unique strengths and accomplishments."
+
+**Premium Resume:**
+"Take your career to the next level with our premium resume package for $299. Our detailed resumes with 6-7 pages will showcase your entire professional journey and leave a lasting impression on recruiters."
+
+**Cover Letter Package:**
+"Make a compelling case with our standard cover letter package for $99. Our AI-assisted tool will help you craft a one-page cover letter that aligns with the job posting and highlights your unique value proposition."
+
+**Career Package:**
+"Unlock your full career potential with our career package for $499. Get a comprehensive resume, a tailored cover letter, and a career coaching session to ensure you're on the right path."
+
+**Outreach Script:**
+
+**Initial Outreach:**
+"Hi [Name], I'm excited to introduce you to ResumeGenius, the AI-assisted resume and cover letter writing service. Our goal is to help you craft a powerful resume and cover letter that showcases your unique value proposition and accelerates your job search. Would you like to learn more about how we can help you?"
+
+**Follow-up Outreach:**
+"Hi [Name], I hope you're doing well. I wanted to follow up on our previous conversation about ResumeGenius. Our team is dedicated to helping you achieve your career goals, and I believe our AI-assisted resume and cover letter writing service can make a significant impact. Would you like to schedule a consultation or try out our service?"
+
+**Referral Script:**
+
+**Refer a Friend:**
+"Hi [Name], I'd like to share a referral opportunity with you. When you refer a friend or family member to ResumeGenius, we'll reward you with 10% off your next service purchase. Plus, we'll donate $50 to a local non-profit organization to support those in need. Help us spread the word and empower more job seekers to achieve their career dreams!"

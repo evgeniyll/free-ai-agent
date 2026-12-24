@@ -1,4 +1,95 @@
 TASK: Create a micro-consulting offer: AI workflow automation for solopreneurs
-PROVIDER: github-models  MODEL: openai/gpt-4.1
+PROVIDER: gemini  MODEL: gemini-3.5-flash
 
-OK
+Here is a complete, step-by-step productized **micro-consulting offer** designed for solopreneurs. 
+
+This offer is structured to be low-friction for the client, high-margin for you, and focused entirely on **speed to value**.
+
+---
+
+# Offer Name: The 90-Minute AI Automation Sprint
+**Tagline:** *Reclaim 5+ hours every week by building a custom, no-code AI engine for your business—in just one session.*
+
+---
+
+## 1. Offer Overview & Core Value Proposition
+* **Target Audience:** Solopreneurs (Coaches, Consultants, Freelancers, Creators, Small Agency Owners).
+* **The Problem:** They spend 30-40% of their time on repetitive tasks (content creation, lead qualification, client onboarding, admin work) and feel overwhelmed by AI tools without knowing how to actually implement them.
+* **The Solution:** A done-with-you micro-consulting sprint where you audit their workflow, build **one custom live AI automation**, and give them a personalized AI roadmap.
+* **Format:** 90-Minute 1-on-1 Zoom Session + Async Execution/Support.
+
+---
+
+## 2. Deliverables & Structure
+
+### Phase 1: Pre-Sprint (Async - 10 Minutes for Client)
+Before the call, the client fills out a 5-minute **Workflow Bottleneck Audit** (Typeform/Tally).
+* *Questions asked:* What tools do you use? What is the most annoying task you do weekly? Where do leads get stuck?
+
+### Phase 2: The 90-Minute Sprint (Live Call)
+* **00:00–00:15 | Workflow Audit:** Analyze their bottleneck and select *one high-impact workflow* to build live.
+* **00:15–00:65 | Live Build (Done-With-You):** Set up the automation live on screen (e.g., using Make.com/Zapier + OpenAI API + Notion/Airtable).
+* **00:65–00:90 | Testing & Prompt Training:** Test the workflow live and train the client on how to use/tweak the system and prompt structures.
+
+### Phase 3: Post-Sprint Handover (Within 24 Hours)
+* **The Custom AI System:** Fully functional automation transferred to their accounts.
+* **Loom Video SOP:** A 3-minute personalized video explaining how the automation works and how to troubleshoot it.
+* **AI Roadmap PDF:** A 1-page document outlining the *next 3 automations* they should build as they scale.
+* **7 Days of WhatsApp/Slack Support:** For minor tweaks or questions post-call.
+
+---
+
+## 3. Pick-Your-Build (Menu of Options)
+To make sales easy, offer them a choice of **one** of these pre-designed, plug-and-play automation frameworks:
+
+1. **The Automated Lead Qualifier & Responder:**
+   * *Flow:* Form Submission $\rightarrow$ OpenAI analyzes response quality $\rightarrow$ Drafts custom reply email $\rightarrow$ Updates CRM/Notion with lead score.
+2. **The Content Repurposing Engine:**
+   * *Flow:* Client drops raw audio/video link into a folder $\rightarrow$ Whisper transcribes it $\rightarrow$ ChatGPT generates 3 LinkedIn posts, 1 newsletter, and 5 tweets $\rightarrow$ Saves to Buffer/Notion.
+3. **The Instant Client Onboarding Engine:**
+   * *Flow:* Client pays invoice $\rightarrow$ System generates custom welcome doc, creates Google Drive folder, sends AI-tailored onboarding questionnaire via email.
+4. **The Inbox & Meeting Assistant:**
+   * *Flow:* Zoom recording uploaded $\rightarrow$ Claude synthesizes action items $\rightarrow$ Drafts follow-up email to client automatically.
+
+---
+
+## 4. Tech Stack Used (No-Code)
+Keep it simple so the client can maintain it without paying high software fees:
+* **Automation:** Make.com or Zapier
+* **AI Engine:** OpenAI API (ChatGPT) or Anthropic Claude API
+* **Database/Workspace:** Notion, Airtable, or Google Workspace
+
+---
+
+## 5. Pricing & Upsell Strategy
+
+### Primary Offer Price: **$497 – $750** (One-Time)
+* *Why this price point works:* It’s an impulse buy for a business owner. Reclaiming 5 hours/week pays for itself in less than two weeks based on standard consulting rates.
+
+### Upsell Path (Backend Revenue):
+1. **The VIP "Done-For-You" Upgrade (+$1,000):** "Don't want to build it together? I'll build 3 full custom automations for you behind the scenes in 48 hours."
+2. **Monthly AI Maintenance Retainer ($297/month):** Unlimited minor automation updates, continuous prompt optimization, and 1 new small build per month.
+
+---
+
+## 6. Landing Page / Outreach Copy (Template)
+
+> **Headline:** Stop Wasting 10 Hours a Week on Admin. Get a Custom AI Automation Built *For You* in 90 Minutes.
+>
+> **Sub-headline:** No complex code. No fluff strategy. Just you, me, and a fully functional AI system tailored to your business by the time we hang up the call.
+>
+> **What You Get:**
+> * 1 Live Custom Automation Built in Real-Time
+> * Personal Video Guide (SOP) to manage it easily
+> * 7 Days of direct support
+> * My $500/hr AI Tech Stack Blueprint
+>
+> **Price:** $497 
+> **[Book Your Sprint Now - Only 4 Spots Open This Week]**
+
+---
+
+## Why This Micro-Consulting Model Succeeds
+1. **Low Time Commitment:** Takes only 2 hours of your time total (pre-work + call + post-video).
+2. **Instant Gratification:** The client leaves the call with a *working asset*, not just advice.
+3. **Productized Efficiency:** Because you reuse core automation templates (Zapier/Make patterns), you can build them in 45 minutes flat while looking like a wizard.

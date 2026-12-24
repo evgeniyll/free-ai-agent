@@ -1,4 +1,4 @@
 TASK: Design a zero-budget agency model: AI does 80% of work, human sells and reviews
-PROVIDER: github-models  MODEL: openai/gpt-4.1
+PROVIDER: grexlabs  MODEL: zhipu/glm-5.3:free
 
-OK
+glm-5.3

@@ -1,4 +1,53 @@
 TASK: Design a YouTube Shorts/TikTok content farm using free AI tools and a monetization path
-PROVIDER: github-models  MODEL: openai/gpt-4.1
+PROVIDER: grexlabs  MODEL: inclusionai/ling-3.2-flash:free
 
-OK
+Here's a step-by-step guide to designing a YouTube Shorts/TikTok content farm using free AI tools and a monetization path:
+
+**Content Creation**
+
+1. **Content Generation**: Use AI-powered tools like:
+	* Lumen5 (free): A video creation platform that uses AI to create short-form videos.
+	* DeepMotion (free): A motion graphics animation platform that uses AI to create animations.
+	* AIVideofy (free): A video creation platform that uses AI to create short-form videos.
+2. **Video Editing**: Use free online video editing tools like:
+	* Invideo (free): A video editing platform that offers AI-powered features like auto-cropping and color correction.
+	* Clipchamp (free): A video editing platform that offers AI-powered features like auto-transitions and color matching.
+3. **Content Optimization**: Use free AI-powered content optimization tools like:
+	* Article Forge (free): A content optimization platform that uses AI to analyze and improve video titles, descriptions, and tags.
+	* TubeTrix (free): A YouTube optimization platform that uses AI to analyze and improve video performance metrics.
+
+**Content Farming**
+
+1. **Content Sourcing**: Use free AI-powered content sourcing tools like:
+	* Quora Answer (free): A platform that uses AI to source content from Quora answers.
+	* Reddit (free): A platform that uses AI to source content from Reddit posts.
+2. **Content Aggregation**: Use free AI-powered content aggregation tools like:
+	* Scoop.it (free): A content aggregation platform that uses AI to curate content from various sources.
+	* Feedly (free): A content aggregation platform that uses AI to curate content from various sources.
+
+**Monetization Path**
+
+1. **AdSense**: Use Google AdSense to monetize YouTube Shorts and TikTok content.
+2. **Sponsored Content**: Partner with brands to create sponsored content, using tools like:
+	* Aspire (free): A platform that connects brands with content creators.
+	* HYPR (free): A platform that connects brands with content creators.
+3. **Affiliate Marketing**: Use affiliate marketing platforms like:
+	* Amazon Associates (free): An affiliate marketing platform that offers commissions for promoting Amazon products.
+	* ShareASale (free): An affiliate marketing platform that offers commissions for promoting various products.
+4. **Membership or Patreon**: Use membership or Patreon platforms like:
+	* Patreon (free): A platform that allows content creators to earn money from fans or supporters.
+	* Memberful (free): A platform that allows content creators to earn money from fans or supporters.
+
+**Additional Revenue Streams**
+
+1. **Merchandise**: Use platforms like Redbubble (free) or Teespring (free) to sell merchandise related to the content.
+2. **Premium Content**: Offer premium content or exclusive content to fans or supporters in exchange for a fee.
+3. **Consulting or Coaching**: Offer consulting or coaching services related to the niche or topic of the content.
+
+**Tools and Infrastructure**
+
+1. **Cloud Hosting**: Use cloud hosting services like Google Cloud (free) or Microsoft Azure (free) to host and manage the content farm.
+2. **Content Management System**: Use free or open-source content management systems like WordPress (free) or Ghost (free) to manage and update the content.
+3. **Analytics and Tracking**: Use free or affordable analytics and tracking tools like Google Analytics (free) or Matomo (free) to track the performance of the content.
+
+By following this step-by-step guide, you can design a YouTube Shorts/TikTok content farm using free AI tools and a monetization path that generates revenue through AdSense, sponsored content, affiliate marketing, membership or Patreon, merchandise, premium content, consulting or coaching, and additional revenue streams.
