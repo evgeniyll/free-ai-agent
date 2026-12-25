@@ -1,0 +1,4 @@
+TASK: Create a plan for flipping domains or social accounts using AI valuation
+PROVIDER: github-models  MODEL: openai/gpt-4.1
+
+OK

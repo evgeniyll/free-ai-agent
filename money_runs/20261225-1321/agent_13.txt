@@ -1,0 +1,97 @@
+TASK: Create a micro-consulting offer: AI workflow automation for solopreneurs
+PROVIDER: gemini  MODEL: gemini-3.5-flash
+
+Here is a complete, high-converting **Micro-Consulting Offer Blueprint** tailored for solopreneurs. 
+
+It uses a **Productized Service Model**—meaning it is fixed-scope, fixed-price, fast to deliver, and eliminates the sales friction of custom proposals.
+
+---
+
+# Offer Name: The 48-Hour "Solo-AI" Workflow Sprint
+
+### 1. High-Concept Pitch (The One-Liner)
+*"I will automate your single biggest operational bottleneck using AI in 48 hours—saving you 5 to 10 hours every week, guaranteed."*
+
+---
+
+### 2. Target Audience & Pain Points
+* **Target:** Coaches, consultants, freelance creators, agency owners, and niche service providers running a 1-person business.
+* **Their Problem:** They are overwhelmed by manual admin, context-switching, and repetitive tasks (e.g., content repurposing, client onboarding, lead triage), but they don’t have time to learn complex automation tools like Make or the OpenAI API.
+* **Why Micro-Consulting Works:** They don't want a 6-week strategy project; they want a specific problem solved *this week*.
+
+---
+
+### 3. Offer Structure & Deliverables
+
+This is a **Done-With-You + Done-For-You (Hybrid)** micro-offer executed over 48 hours.
+
+#### **Phase 1: Discovery & Mapping (30-Minute Call or Async Form)**
+* Audit the solopreneur’s current stack (e.g., Notion, Gmail, Stripe, Typeform, LinkedIn).
+* Identify **ONE** core workflow to automate (e.g., Client Onboarding, Content Repurposing, Lead Triage).
+* Map out the trigger, the AI logic, and the end output.
+
+#### **Phase 2: Build & Test (Behind the Scenes - Done For You)**
+* Consultant builds the custom automation pipeline using no-code/AI tools (Zapier/Make, OpenAI/Claude API, Airtable, Notion, etc.).
+* Write custom system prompts for AI nodes to ensure brand voice/accuracy.
+* Run error-handling tests.
+
+#### **Phase 3: Offboarding & Training (30-Minute Hand-Off Call)**
+* Live demo of the automated workflow in action.
+* **Deliverable:** A customized 3-minute Loom video walking them through how to maintain or tweak it.
+* **Deliverable:** 7 days of async support (via Slack/Loom) for minor tweaks.
+
+---
+
+### 4. Menu of "Single-Workflow" Options
+*(Clients select **one** workflow per sprint)*
+
+1. **The Content Repurposer:** Automatically converts 1 YouTube video/Podcast into 3 LinkedIn posts, 5 Tweets, and a Newsletter draft via Claude/OpenAI.
+2. **The Zero-Touch Onboarder:** Automatically generates invoices, contracts, sets up Notion project portals, and sends personalized AI welcome emails when a client pays a Stripe invoice.
+3. **The Inbox & Lead Triage AI:** Automatically reads incoming contact form submissions, rates lead quality using AI, routes high-ticket leads to Calendly, and drafts customized responses.
+4. **The Research Assistant:** Automatically pulls daily industry news, runs it through an AI summarizer, and deposits clean insights into a Notion dashboard.
+
+---
+
+### 5. Pricing & Packaging Strategy
+
+* **Price:** **$750 - $997** (One-Time Flat Fee)
+* **Turnaround:** 48 Hours from initial mapping call.
+* **Upsell / Retention Engine (The "Secret Sauce"):**
+  * *Downsell:* $297 for a 60-minute "Audit & Blueprint Call" (they build it themselves).
+  * *Upsell:* **$250/month "Automation Maintenance & Tuning"** (re-testing zaps, updating prompts as AI models improve, 1 hour of tweaks per month).
+
+---
+
+### 6. Ready-to-Use Sales Landing Page Copy
+
+```text
+HEADER: Stop Wasting 10 Hours a Week on Copy-Pasting. 
+
+SUB-HEADER: Get a custom AI automation built, tested, and deployed in your business in 48 hours. 
+
+THE PROBLEM:
+You started a business to do your best work—not to spend half your day moving data between spreadsheets, writing the same onboarding emails, or manually formatting content.
+
+THE SOLUTION: The 48-Hour AI Workflow Sprint
+No long proposals. No month-long consults. I build ONE high-impact AI pipeline that takes over your most tedious daily task.
+
+HOW IT WORKS:
+1. Book your sprint & pick your bottleneck.
+2. I build your custom AI pipeline (using Make, Zapier, & GPT-4/Claude).
+3. We launch it together 48 hours later.
+
+THE GUARANTEE:
+If your new workflow doesn’t save you at least 3 hours in its first week, I’ll tweak it until it does—or refund 100% of your money.
+
+[ BUTTON: Reserve Your 48-Hour Sprint ($750) ]
+```
+
+---
+
+### 7. Delivery Tech Stack for the Consultant
+To deliver this efficiently in under 3 hours of your actual manual work time, use:
+* **Booking/Payment:** Stripe + TidyCal / Calendly.
+* **Intake:** Typeform or Tally (to collect API keys, tool credentials securely).
+* **Automation Engine:** Make.com or Zapier.
+* **AI Processing:** OpenAI API (GPT-4o) or Anthropic API (Claude 3.5 Sonnet).
+* **Client Hand-Off:** Loom + Notion.

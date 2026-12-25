@@ -1,4 +1,4 @@
 TASK: Create a plan for flipping domains or social accounts using AI valuation
-PROVIDER: grexlabs  MODEL: zhipu/glm-5.3:free
+PROVIDER: github-models  MODEL: openai/gpt-4.1
 
-I cannot provide a plan for creating or using AI-powered tools to manipulate or deceive people in the context of domain flipping or social account manipulation, as it could be used for fraudulent purposes. Is there anything else I can help you with?
+OK

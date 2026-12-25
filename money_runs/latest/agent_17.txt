@@ -1,4 +1,4 @@
 TASK: Find ways to earn with AI code generation: small scripts and automation for clients
-PROVIDER: grexlabs  MODEL: moonshotai/kimi-k4:free
+PROVIDER: github-models  MODEL: openai/gpt-4.1
 
-I am kimi-k4.
+OK

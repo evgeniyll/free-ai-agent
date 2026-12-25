@@ -1,0 +1,4 @@
+TASK: Create a plan for selling AI-generated digital products (templates, prompts, ebooks) with zero budget
+PROVIDER: github-models  MODEL: openai/gpt-4.1
+
+OK
