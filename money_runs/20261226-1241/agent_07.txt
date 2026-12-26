@@ -1,0 +1,84 @@
+TASK: Create a service: AI-assisted resume and cover letter writing with pricing and outreach script
+PROVIDER: grexlabs  MODEL: auto:free
+
+Here's a step-by-step guide to creating a service for AI-assisted resume and cover letter writing with pricing and outreach script:
+
+**Service Description:**
+
+* **Service Name:** ResumeGenius
+* **Tagline:** "Elevate Your Job Search with AI-Powered Resume and Cover Letter Writing"
+* **Description:** Our AI-assisted resume and cover letter writing service helps job seekers create high-quality, customized documents that attract the attention of hiring managers and recruiters. Our cutting-edge technology analyzes the job market, identifies relevant keywords, and writes compelling resumes and cover letters that showcase your skills and experience.
+
+**Pricing:**
+
+1. **Basic Package:**
+	* Resume writing: $99 (one-time payment)
+	* Cover letter writing: $69 (one-time payment)
+	* Resume + Cover letter bundle: $149 (one-time payment)
+2. **Premium Package:**
+	* Resume writing: $299 (one-time payment)
+	* Cover letter writing: $199 (one-time payment)
+	* Resume + Cover letter bundle: $399 (one-time payment)
+3. **Elite Package:**
+	* Resume writing: $599 (one-time payment)
+	* Cover letter writing: $399 (one-time payment)
+	* Resume + Cover letter bundle: $999 (one-time payment)
+4. **Additional Services:**
+	* LinkedIn profile optimization: $99 (one-time payment)
+	* Career coaching: $199 (one-time payment)
+
+**Outreach Script:**
+
+Here's an example outreach script you can use to promote your service:
+
+**Email Template:**
+
+Subject: Boost Your Job Search with AI-Powered Resume and Cover Letter Writing
+
+Dear [First Name],
+
+Are you tired of spending hours crafting the perfect resume and cover letter, only to have them go unnoticed by hiring managers and recruiters? Do you want to increase your chances of landing your dream job?
+
+Our AI-assisted resume and cover letter writing service can help! With our cutting-edge technology, we'll analyze the job market, identify relevant keywords, and write compelling documents that showcase your skills and experience.
+
+Our services include:
+
+* AI-powered resume writing with tailored keywords and formatting
+* Cover letter writing with persuasive opening and closing statements
+* Resume and cover letter bundles for maximum impact
+* LinkedIn profile optimization for enhanced online presence
+* Career coaching for guidance on job search strategies
+
+Choose from our three packages:
+
+* Basic Package: Resume writing ($99), Cover letter writing ($69), Resume + Cover letter bundle ($149)
+* Premium Package: Resume writing ($299), Cover letter writing ($199), Resume + Cover letter bundle ($399)
+* Elite Package: Resume writing ($599), Cover letter writing ($399), Resume + Cover letter bundle ($999)
+
+Don't let your job search stall due to lackluster documentation. Sign up for our AI-assisted resume and cover letter writing service today and start landing interviews tomorrow!
+
+Best regards,
+
+[Your Name]
+
+**Target Audience:**
+
+* Job seekers
+* Career coaches
+* Resume writers
+* Recruiters
+
+**Marketing Channels:**
+
+* Social media advertising (Facebook, LinkedIn, Twitter)
+* Google Ads
+* Email marketing campaigns
+* Referrals and word-of-mouth advertising
+
+**Partnerships:**
+
+* Collaborate with career coaches and job search consultants to offer bundled services
+* Partner with job boards and job search platforms to promote your service
+* Join professional associations for resume writers and career coaches to expand your network
+
+By following these steps, you can create a comprehensive service that offers value to job seekers and establishes your expertise in AI-assisted resume and cover letter writing. Good luck with your marketing efforts!

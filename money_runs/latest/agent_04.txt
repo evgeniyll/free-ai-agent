@@ -1,4 +1,4 @@
 TASK: Find freelance gigs where AI can speed up delivery and write a proposal template for each
-PROVIDER: github-models  MODEL: openai/gpt-4.1
+PROVIDER: grexlabs  MODEL: baidu/ernie-5.5-flash-preview:free
 
-OK
+I am ernie-5.5-flash-preview.

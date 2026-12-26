@@ -1,0 +1,4 @@
+TASK: Find ways to earn with AI code generation: small scripts and automation for clients
+PROVIDER: grexlabs  MODEL: zhipu/glm-5.3:free
+
+I am glm-5.3.

@@ -1,0 +1,91 @@
+TASK: Create a micro-consulting offer: AI workflow automation for solopreneurs
+PROVIDER: gemini  MODEL: gemini-3.5-flash
+
+Here is a complete, market-ready micro-consulting offer designed to sell quickly, deliver fast results, and yield high profit margins.
+
+---
+
+# Offer Architecture: The 90-Minute AI Workflow Sprint
+
+### 1. Strategic Positioning
+*   **Target Audience:** Solopreneurs (coaches, consultants, creators, and freelancers) generating $5k–$20k/month who are drowning in manual administrative or content tasks.
+*   **Core Problem:** They are spending 10–15 hours a week doing "digital housekeeping" (copy-pasting data, drafting repetitive emails, manual lead follow-ups, content re-formatting).
+*   **Core Value Proposition:** *"Reclaim 10 hours of your workweek in 7 days without learning how to code."*
+*   **Format:** Micro-Consulting (1-week turnaround, low-friction onboarding, high-impact outcome).
+
+---
+
+### 2. Offer Breakdown & Deliverables
+
+#### **Product Name:** The Solopreneur AI OS Sprint
+**Tagline:** 1 Audit. 2 Custom Automations. 10 Hours Saved Every Week.
+
+#### **What’s Included:**
+
+1.  **Step 1: Async Workflow Audit (Day 1)**
+    *   Client fills out a 5-minute intake form listing their tech stack (e.g., Notion, Gmail, Stripe, ConvertKit) and their top 3 time-wasters.
+2.  **Step 2: Strategy & Mapping Call (Day 2 — 30 Minutes)**
+    *   A focused 30-minute call to select the **2 high-ROI workflows** to automate (e.g., *Lead Onboarding Engine* OR *AI Content Repurposer*).
+3.  **Step 3: The Build (Days 3–5 — Done-For-You)**
+    *   You (the consultant) build and test the 2 custom automations using tools like Make.com, Zapier, ChatGPT API, or Claude.
+4.  **Step 4: Live Hand-off & Training (Day 6 — 45 Minutes)**
+    *   A live walkthrough showing them how it works.
+    *   Custom Loom video SOPs (Standard Operating Procedures) recorded for their personal reference.
+5.  **Step 5: 7-Day Safety Net (Async Support)**
+    *   7 days of Slack/email support to fix any bugs or tweaks as they use the system.
+
+---
+
+### 3. Example Workflows You Deliver (Choose 2 per client)
+
+*   **Option A: The Content Multiplier**
+    *   *Trigger:* Client drops an audio file/video into Google Drive.
+    *   *Automation:* AI transcribes it, formats it into a newsletter draft, generates 3 LinkedIn posts, and saves them directly to Notion/Buffer.
+*   **Option B: The Instant Lead Converter**
+    *   *Trigger:* A new form submission or DM comes in.
+    *   *Automation:* AI researches the prospect's website, qualifies the lead, drafts a personalized reply email in Gmail draft, and logs them to a CRM.
+*   **Option C: The Client Onboarding Engine**
+    *   *Trigger:* Contract signed / Invoice paid in Stripe.
+    *   *Automation:* Generates a Google Drive folder, sends a personalized AI welcome email with custom links, and creates a project board automatically.
+
+---
+
+### 4. Pricing & Unit Economics
+
+*   **Price Point:** **$750** (Introductory) to **$1,200** (Standard)
+*   **Time Commitment for You:** 3 to 4 total hours per client.
+    *   *Intake/Strategy:* 45 mins
+    *   *Build Time:* 1.5 - 2 hours (using templates you create over time)
+    *   *Hand-off:* 45 mins
+*   **Effective Hourly Rate:** ~$200 – $300/hour.
+
+---
+
+### 5. Sales Landing Page / Pitch Copy (Copy & Paste Template)
+
+> **Headline:** Stop acting like an executive assistant in your own business.
+>
+> **Sub-headline:** I will build 2 custom AI-powered workflows in your business that instantly save you 10+ hours a week. No complex software to learn. Built in 7 days.
+>
+> **The Problem:**
+> You started your business for freedom, but now you’re stuck spending hours manually transferring data, re-formatting content, and drafting emails. 
+>
+> **The Solution:**
+> The **Solopreneur AI OS Sprint**. A fast-track micro-consulting service built for busy solo operators. 
+> 
+> Here’s how it works:
+> 1. **We Audit:** We identify your biggest time sinks in a 30-min call.
+> 2. **I Build:** I set up 2 tailor-made AI automations behind the scenes.
+> 3. **You Launch:** I give you the keys, step-by-step videos, and 7 days of support.
+>
+> **Investment:** $850 (One-time)
+> **Guarantee:** If we don't save you at least 5 hours in your first week using the system, I'll build a 3rd automation for free.
+>
+> **[ Button: Claim 1 of 3 Sprint Slots This Week ]**
+
+---
+
+### 6. Growth & Upsell Strategy (How to scale this)
+
+*   **The Upsell (Recurring Revenue):** Offer a **"Monthly AI Maintenance & Tuning"** package for **$197/month** to build 1 new mini-automation per month and fix broken API connections.
+*   **The Scalability Hack:** Create pre-built Make.com/Zapier blueprints for common solopreneur tools (Notion, Gmail, OpenAI). Once you build a workflow once, deploying it for client #5 takes only 20 minutes.
