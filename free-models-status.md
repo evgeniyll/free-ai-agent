@@ -1,6 +1,6 @@
 # Free provider & model status
 
-Checked: 2026-12-26T12:00:26.026344+00:00
+Checked: 2026-12-27T12:14:37.902670+00:00
 
 ## Provider health
 
@@ -14,7 +14,7 @@ Checked: 2026-12-26T12:00:26.026344+00:00
 | Google Gemini | OK | HTTP 200 |
 | Z.AI (GLM) | FAIL | no key (ZAI_API_KEY) |
 | NVIDIA NIM | FAIL | no key (NVIDIA_API_KEY) |
-| GrexLabs (keyless) | OK | HTTP 200 |
+| GrexLabs (keyless) | FAIL | HTTP Error 403: Forbidden |
 | FreeModel.in | FAIL | no key (FREEMODEL_API_KEY) |
 
 ## Collected free models
