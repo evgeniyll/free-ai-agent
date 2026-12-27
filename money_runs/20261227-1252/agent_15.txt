@@ -1,0 +1,52 @@
+TASK: Design a cold email outreach service powered by AI personalization
+PROVIDER: pollinations  MODEL: openai
+
+Here is a design for a cold email outreach service powered by AI personalization, broken down step by step.
+
+### 1. Problem Analysis
+The core issue with traditional cold emailing is the "spray and pray" approach: high volume, low relevance, and high spam risk. Recipients ignore generic messages, and senders burn through domains. The solution is hyper-personalization at scale, leveraging AI to bridge the gap between "spam" and "relevant outreach."
+
+### 2. Core Value Proposition
+The service won't just send emails; it will generate **contextual relevance**. Instead of inserting a prospect's first name, the AI will analyze public data (LinkedIn, company news, tech stacks) to find a specific pain point or achievement relevant to that prospect, and craft an opening line that feels like a human wrote it after 10 minutes of research.
+
+### 3. System Architecture & Workflow
+
+**Phase A: Data Ingestion & Enrichment**
+*   **Input:** User provides a list of prospects (Name, Company, Website, LinkedIn URL).
+*   **Enrichment Engine:** The system passes this data through an enrichment API (e.g., Apollo, Clearbit) to fill in technographic data (e.g., "Uses HubSpot," "Uses AWS") and firmographic data (e.g., "Series B funding," "50-200 employees").
+*   **Signal Scraping:** A lightweight scraper gathers recent triggers (e.g., "Hiring for a Head of Product," "Launched new blog," "Mentioned in TechCrunch").
+
+**Phase B: The AI Personalization Layer**
+This is the engine. It uses a **Few-Shot Prompting** strategy to ensure consistency and brand voice.
+
+*   **Prompt Structure:**
+    *   *Context:* "You are a sales representative for [Company Name]."
+    *   *Prospect Profile:* "The prospect is the [Job Title] at [Company]. They recently [Event/Trigger]. Their tech stack includes [Tools]."
+    *   *Task:* "Write a 3-sentence cold email opening. The first sentence must reference the trigger. The second sentence must establish credibility (briefly). The third sentence must offer a low-friction value proposition. Use a [Casual/Formal] tone."
+*   **Output Generation:** The AI generates three variants (A/B/C) for every prospect to avoid sounding like a bot.
+
+**Phase C: Compliance & Safety**
+*   **Spam Score Filter:** Integration with an API (like ZeroBounce or Hunter) to check domain health and spam triggers before sending.
+*   **Opt-out Management:** Automatic parsing of reply emails to add recipients to a suppression list.
+
+**Phase D: Delivery & Sequencing**
+*   **Rotating Infrastructure:** The service uses a pool of "warmed" email accounts to distribute sends, preventing any single domain from being flagged by Google/Yahoo.
+*   **AI-Driven Sequencing:** If the prospect doesn't open the first email, the AI analyzes the reply pattern (or lack thereof) and suggests a follow-up angle based on the prospect's likely response to different value props.
+
+### 4. User Experience (The "Dashboard")
+
+**The "Campaign Builder" Flow:**
+1.  **Upload List:** User drags and drops an CSV file.
+2.  **AI Analysis:** A progress bar indicates "Analyzing triggers and technographics..." (takes ~2-3 seconds per record).
+3.  **Review & Edit:** The user sees a table of generated openers. They can click "Regenerate" or manually edit the AI output before it hits the send queue.
+4.  **Launch:** User selects "Send now" or "Send over 5 days (drip campaign)."
+
+### 5. Competitive Differentiation
+
+Most existing tools (like SmartLead or Mailshake) focus on *delivery* and *automation*. This service differentiates itself by focusing on the **Quality of the Hook**.
+
+*   **Standard Tool:** "Hi [Name], I noticed you're at [Company]. I'd love to discuss how we can help you save time."
+*   **AI Service:** "Hi [Name], I saw your recent post about struggling with [Specific Pain]. We actually helped [Competitor/Similar Company] reduce churn by 20% using [Method]. Do you have 5 minutes on Thursday to chat about how we might do the same for you?"
+
+### Summary
+This service pivots cold emailing from a numbers game into a relevance game. By treating each email as a unique piece of micro-journalism rather than a form letter, it respects the prospect's time and significantly increases reply rates, while automating the tedious research aspect for the sales rep.

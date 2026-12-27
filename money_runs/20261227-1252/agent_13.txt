@@ -1,0 +1,4 @@
+TASK: Create a micro-consulting offer: AI workflow automation for solopreneurs
+PROVIDER: github-models  MODEL: openai/gpt-4.1
+
+OK
