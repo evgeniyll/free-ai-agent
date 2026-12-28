@@ -1,0 +1,4 @@
+TASK: Design 3 realistic ways to earn money online with free AI tools and choose one with a 7-day action plan
+PROVIDER: github-models  MODEL: openai/gpt-4.1
+
+OK

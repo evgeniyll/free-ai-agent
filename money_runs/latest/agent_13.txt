@@ -1,4 +1,42 @@
 TASK: Create a micro-consulting offer: AI workflow automation for solopreneurs
-PROVIDER: github-models  MODEL: openai/gpt-4.1
+PROVIDER: pollinations  MODEL: openai
 
-OK
+Here is a thoughtfully constructed micro-consulting offer designed specifically for the solopreneur market.
+
+***
+
+### The "Autopilot Architect" Micro-Consulting Offer
+
+**Target Audience:** Solopreneurs and micro-business owners feeling the crunch of administrative overhead.
+
+**The Core Problem:**
+You are great at your zone of genius, but you’re drowning in repetitive tasks. You know AI can save you time, but you don't have the technical bandwidth or the "prompt engineering" skills to build the workflows yourself. You need a system that runs in the background while you focus on revenue-generating activities.
+
+**The Solution:**
+A focused, low-risk engagement to audit your current pain points and build 2-3 "set-and-forget" automations that integrate AI into your daily operations.
+
+**The Offer Structure:**
+
+**Phase 1: The Diagnostic (30 mins)**
+*   **Goal:** Identify your "leakiest" bucket of time.
+*   **Deliverable:** A "Pain Point Map"—a prioritized list of your top 3 repetitive tasks (e.g., lead intake, meeting prep, client onboarding) and a recommendation on which AI tool best fits each.
+
+**Phase 2: The Build (2 hours)**
+*   **Goal:** Actionable automation.
+*   **Deliverable:** I will build 2 ready-to-use AI workflows tailored to your specific tools (e.g., connecting Gmail/Calendars to a Large Language Model for auto-drafting responses, or setting up a custom GPT for document analysis). I handle the prompt engineering and integration; you provide the data/context.
+
+**Phase 3: The Handoff (15 mins)**
+*   **Goal:** Sustainability.
+*   **Deliverable:** A one-page "Run Guide" for each automation so you (or a VA) can maintain it without needing a computer science degree.
+
+**Pricing & Logistics:**
+*   **Investment:** $297 USD (one-time).
+*   **Format:** Conducted via Zoom/Teams. You send me a list of your current tools and your biggest "annoyances" 48 hours prior.
+*   **Turnaround:** Phase 2 deliverables are provided within 5 business days after the diagnostic call.
+
+***
+
+**Why this works as a micro-offer:**
+*   **Low Commitment:** At $297, it is an impulsive "yes" for most solopreneurs, unlike a $5k retainer.
+*   **Tangible Output:** Clients often fear buying "strategy" without "results." This offers concrete deliverables (the workflows and the guide).
+*   **Specificity:** By targeting "solopreneurs" and focusing on "workflow automation," you filter out the enterprise clients who want custom software and attract the exact person who needs help organizing their chaos.
