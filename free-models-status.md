@@ -1,6 +1,6 @@
 # Free provider & model status
 
-Checked: 2026-12-27T12:14:37.902670+00:00
+Checked: 2026-12-28T14:57:15.321865+00:00
 
 ## Provider health
 
