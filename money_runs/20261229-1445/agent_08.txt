@@ -1,0 +1,4 @@
+TASK: Plan a local business lead generation service using AI and free data sources
+PROVIDER: github-models  MODEL: openai/gpt-4.1
+
+OK

@@ -1,42 +1,87 @@
 TASK: Create a micro-consulting offer: AI workflow automation for solopreneurs
-PROVIDER: pollinations  MODEL: openai
+PROVIDER: gemini  MODEL: gemini-3.5-flash
 
-Here is a thoughtfully constructed micro-consulting offer designed specifically for the solopreneur market.
+Here is a complete, market-ready micro-consulting offer designed for high conversion, fast delivery, and clear ROI for solopreneurs.
 
-***
+---
 
-### The "Autopilot Architect" Micro-Consulting Offer
+# Micro-Consulting Offer: *The 90-Minute AI Workflow Accelerator*
 
-**Target Audience:** Solopreneurs and micro-business owners feeling the crunch of administrative overhead.
+### ** Target Audience**
+Freelancers, executive coaches, course creators, and solo consultants who are drowning in admin, manual content repurposing, or client onboarding tasks, but don't have the time or technical skill to set up complex automations.
 
-**The Core Problem:**
-You are great at your zone of genius, but you’re drowning in repetitive tasks. You know AI can save you time, but you don't have the technical bandwidth or the "prompt engineering" skills to build the workflows yourself. You need a system that runs in the background while you focus on revenue-generating activities.
+---
 
-**The Solution:**
-A focused, low-risk engagement to audit your current pain points and build 2-3 "set-and-forget" automations that integrate AI into your daily operations.
+## 1. Offer Positioning
 
-**The Offer Structure:**
+*   **Tagline:** Stop doing $15/hr admin work. Reclaim 5+ hours every week with custom AI automations built *for* you in 90 minutes.
+*   **Format:** 1-on-1 Async Audit + 90-Minute Live Co-Building Session + 7 Days Support.
+*   **Price:** **$497** (One-time, fixed price).
 
-**Phase 1: The Diagnostic (30 mins)**
-*   **Goal:** Identify your "leakiest" bucket of time.
-*   **Deliverable:** A "Pain Point Map"—a prioritized list of your top 3 repetitive tasks (e.g., lead intake, meeting prep, client onboarding) and a recommendation on which AI tool best fits each.
+---
 
-**Phase 2: The Build (2 hours)**
-*   **Goal:** Actionable automation.
-*   **Deliverable:** I will build 2 ready-to-use AI workflows tailored to your specific tools (e.g., connecting Gmail/Calendars to a Large Language Model for auto-drafting responses, or setting up a custom GPT for document analysis). I handle the prompt engineering and integration; you provide the data/context.
+## 2. What the Client Gets (Deliverables)
 
-**Phase 3: The Handoff (15 mins)**
-*   **Goal:** Sustainability.
-*   **Deliverable:** A one-page "Run Guide" for each automation so you (or a VA) can maintain it without needing a computer science degree.
+1.  **Pre-Call Bottleneck Audit (Async):** A 5-minute form where the client details their current tools (Notion, Gmail, Zapier, ChatGPT, etc.) and their biggest time-wasters.
+2.  **90-Minute Live Build Session:** 
+    *   *First 20 mins:* Map out their single biggest operational bottleneck.
+    *   *Next 50 mins:* Live-build the automation together (using tools like Make.com, Zapier, ChatGPT API, or Custom GPTs).
+    *   *Final 20 mins:* Test, optimize, and train the solopreneur on how to run it.
+3.  **Custom "Plug & Play" SOP:** A personalized 2-minute Loom video and 1-page document explaining how their new automated system works.
+4.  **7-Day "Bug-Free" Guarantee:** 1 week of async Slack/email support to tweak the workflow if anything breaks.
 
-**Pricing & Logistics:**
-*   **Investment:** $297 USD (one-time).
-*   **Format:** Conducted via Zoom/Teams. You send me a list of your current tools and your biggest "annoyances" 48 hours prior.
-*   **Turnaround:** Phase 2 deliverables are provided within 5 business days after the diagnostic call.
+---
 
-***
+## 3. The 3 "Choose Your Own Adventure" Packages
+*(To make the decision easy, present 3 pre-built workflow templates they can choose from)*
 
-**Why this works as a micro-offer:**
-*   **Low Commitment:** At $297, it is an impulsive "yes" for most solopreneurs, unlike a $5k retainer.
-*   **Tangible Output:** Clients often fear buying "strategy" without "results." This offers concrete deliverables (the workflows and the guide).
-*   **Specificity:** By targeting "solopreneurs" and focusing on "workflow automation," you filter out the enterprise clients who want custom software and attract the exact person who needs help organizing their chaos.
+*   **Option A: The Content Engine**
+    *   *What it does:* Turns 1 YouTube video or podcast transcript into 5 LinkedIn posts, a newsletter draft, and 3 Twitter threads automatically routed to Notion/Buffer.
+*   **Option B: Touchless Client Onboarding**
+    *   *What it does:* When a client signs a contract/pays an invoice $\rightarrow$ Auto-create their Google Drive folder, generate a custom Notion dashboard, and send a personalized AI-written welcome email.
+*   **Option C: Inbox & Lead Qualification System**
+    *   *What it does:* Automatically reads incoming contact form leads, uses AI to rate lead quality, draft a context-aware response, and update their CRM.
+
+---
+
+## 4. Why This Works (The "Micro" Advantage)
+
+*   **For the Client:** No 3-month commitments, no $3,000+ agency retainers, no technical jargon. They walk away from a single call with a working system.
+*   **For You (The Consultant):** High hourly rate ($497 for ~2.5 hours total work = ~$200/hr), fast turnaround, zero scope creep (strictly limited to ONE workflow).
+
+---
+
+## 5. Ready-to-Use Pitch Copy (Landing Page or Email)
+
+> **Subject:** Reclaim 5 hours this week (without hiring an assistant)
+>
+> Hey [Name],
+> 
+> As a solopreneur, your time is your business. But right now, you’re likely spending hours on:
+> ❌ Manually copy-pasting content across platforms
+> ❌ Copy-pasting data between Notion, emails, and CRMs
+> ❌ Sending the same onboarding emails over and over
+> 
+> You know AI can fix this, but you don't have 20 hours to learn Make.com or program APIs.
+> 
+> That’s why I created **The 90-Minute AI Workflow Accelerator**.
+> 
+> Here’s how it works:
+> 1. You fill out a 5-minute questionnaire about your setup.
+> 2. We hop on a 90-minute Zoom call.
+> 3. I build and launch **one fully automated, custom AI workflow** right in front of you.
+> 4. You get your time back instantly.
+> 
+> **Investment:** $497. 
+> **Result:** 5–10 hours saved every single week, forever.
+> 
+> Want to automate your biggest headache this week? 
+> **[Link: Book your 90-Minute Session Here]**
+
+---
+
+## 6. How to Scale This Later
+
+Once you deliver 5–10 of these micro-sessions, you can:
+1.  **Upsell a Monthly Retainer:** Offer a "$299/mo AI Maintenance & Optimization" package (handling system breaks and building 1 micro-automation per month).
+2.  **Turn into a Digital Product:** Package your most popular built workflows into a $97 template/course kit.

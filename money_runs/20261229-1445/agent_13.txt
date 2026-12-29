@@ -1,0 +1,87 @@
+TASK: Create a micro-consulting offer: AI workflow automation for solopreneurs
+PROVIDER: gemini  MODEL: gemini-3.5-flash
+
+Here is a complete, market-ready micro-consulting offer designed for high conversion, fast delivery, and clear ROI for solopreneurs.
+
+---
+
+# Micro-Consulting Offer: *The 90-Minute AI Workflow Accelerator*
+
+### ** Target Audience**
+Freelancers, executive coaches, course creators, and solo consultants who are drowning in admin, manual content repurposing, or client onboarding tasks, but don't have the time or technical skill to set up complex automations.
+
+---
+
+## 1. Offer Positioning
+
+*   **Tagline:** Stop doing $15/hr admin work. Reclaim 5+ hours every week with custom AI automations built *for* you in 90 minutes.
+*   **Format:** 1-on-1 Async Audit + 90-Minute Live Co-Building Session + 7 Days Support.
+*   **Price:** **$497** (One-time, fixed price).
+
+---
+
+## 2. What the Client Gets (Deliverables)
+
+1.  **Pre-Call Bottleneck Audit (Async):** A 5-minute form where the client details their current tools (Notion, Gmail, Zapier, ChatGPT, etc.) and their biggest time-wasters.
+2.  **90-Minute Live Build Session:** 
+    *   *First 20 mins:* Map out their single biggest operational bottleneck.
+    *   *Next 50 mins:* Live-build the automation together (using tools like Make.com, Zapier, ChatGPT API, or Custom GPTs).
+    *   *Final 20 mins:* Test, optimize, and train the solopreneur on how to run it.
+3.  **Custom "Plug & Play" SOP:** A personalized 2-minute Loom video and 1-page document explaining how their new automated system works.
+4.  **7-Day "Bug-Free" Guarantee:** 1 week of async Slack/email support to tweak the workflow if anything breaks.
+
+---
+
+## 3. The 3 "Choose Your Own Adventure" Packages
+*(To make the decision easy, present 3 pre-built workflow templates they can choose from)*
+
+*   **Option A: The Content Engine**
+    *   *What it does:* Turns 1 YouTube video or podcast transcript into 5 LinkedIn posts, a newsletter draft, and 3 Twitter threads automatically routed to Notion/Buffer.
+*   **Option B: Touchless Client Onboarding**
+    *   *What it does:* When a client signs a contract/pays an invoice $\rightarrow$ Auto-create their Google Drive folder, generate a custom Notion dashboard, and send a personalized AI-written welcome email.
+*   **Option C: Inbox & Lead Qualification System**
+    *   *What it does:* Automatically reads incoming contact form leads, uses AI to rate lead quality, draft a context-aware response, and update their CRM.
+
+---
+
+## 4. Why This Works (The "Micro" Advantage)
+
+*   **For the Client:** No 3-month commitments, no $3,000+ agency retainers, no technical jargon. They walk away from a single call with a working system.
+*   **For You (The Consultant):** High hourly rate ($497 for ~2.5 hours total work = ~$200/hr), fast turnaround, zero scope creep (strictly limited to ONE workflow).
+
+---
+
+## 5. Ready-to-Use Pitch Copy (Landing Page or Email)
+
+> **Subject:** Reclaim 5 hours this week (without hiring an assistant)
+>
+> Hey [Name],
+> 
+> As a solopreneur, your time is your business. But right now, you’re likely spending hours on:
+> ❌ Manually copy-pasting content across platforms
+> ❌ Copy-pasting data between Notion, emails, and CRMs
+> ❌ Sending the same onboarding emails over and over
+> 
+> You know AI can fix this, but you don't have 20 hours to learn Make.com or program APIs.
+> 
+> That’s why I created **The 90-Minute AI Workflow Accelerator**.
+> 
+> Here’s how it works:
+> 1. You fill out a 5-minute questionnaire about your setup.
+> 2. We hop on a 90-minute Zoom call.
+> 3. I build and launch **one fully automated, custom AI workflow** right in front of you.
+> 4. You get your time back instantly.
+> 
+> **Investment:** $497. 
+> **Result:** 5–10 hours saved every single week, forever.
+> 
+> Want to automate your biggest headache this week? 
+> **[Link: Book your 90-Minute Session Here]**
+
+---
+
+## 6. How to Scale This Later
+
+Once you deliver 5–10 of these micro-sessions, you can:
+1.  **Upsell a Monthly Retainer:** Offer a "$299/mo AI Maintenance & Optimization" package (handling system breaks and building 1 micro-automation per month).
+2.  **Turn into a Digital Product:** Package your most popular built workflows into a $97 template/course kit.

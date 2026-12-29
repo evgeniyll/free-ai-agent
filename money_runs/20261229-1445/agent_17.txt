@@ -1,0 +1,4 @@
+TASK: Find ways to earn with AI code generation: small scripts and automation for clients
+PROVIDER: github-models  MODEL: openai/gpt-4.1
+
+OK
