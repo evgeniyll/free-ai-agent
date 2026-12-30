@@ -1,0 +1,4 @@
+TASK: Create a plan to monetize an AI prompt library or template store
+PROVIDER: github-models  MODEL: openai/gpt-4.1
+
+OK
