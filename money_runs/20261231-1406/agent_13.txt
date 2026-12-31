@@ -1,0 +1,94 @@
+TASK: Create a micro-consulting offer: AI workflow automation for solopreneurs
+PROVIDER: gemini  MODEL: gemini-3.5-flash
+
+Here is a complete, market-ready micro-consulting offer designed specifically for solopreneurs. It is structured to be high-margin, low-fulfillment friction, and easy for a buyer to say "yes" to.
+
+---
+
+# Offer Blueprint: "The Solopreneur AI OS" (1-Day Automation Sprint)
+
+### **Core Promise**
+*"Reclaim 10+ hours a week by building your custom, self-running AI workflow in a single 90-minute session—without learning code or hiring an expensive developer."*
+
+---
+
+### **1. Target Audience & Positioning**
+* **Ideal Client:** Coaches, consultants, freelancers, and content creators making $5k–$20k+/month who are overwhelmed by admin tasks and don't have time to figure out AI tools.
+* **The Core Pain:** They know AI can save them time, but they suffer from "tool fatigue" (Make, Zapier, ChatGPT, Claude, Notion) and don't know how to connect them logically.
+* **The Pitch:** *"Stop spending Sunday nights doing admin work. Let’s automate your most annoying business process in one afternoon."*
+
+---
+
+### **2. What’s Included (The Deliverables)**
+
+This is a **"Done-With-You" (DWY)** micro-consulting package designed for fast execution.
+
+1. **Pre-Sprint Workflow Audit (Async)**
+   * A 5-minute form + Loom video submit where the client shows their current manual, messy process (e.g., client onboarding, content repurposing, or lead intake).
+2. **The 90-Minute "Live Build" Sprint (Zoom)**
+   * **First 30 Mins:** Map the ideal hands-free workflow live on a digital whiteboard (Miro/Whimsical).
+   * **Next 60 Mins:** Build and connect the integration live using their tools (e.g., Zapier/Make + ChatGPT API + Notion/Google Workspace/CRM).
+3. **Custom "AI Prompt Engine"**
+   * 2–3 bespoke, systemized prompts engineered specifically for their brand tone and specific business outputs.
+4. **Handoff Package & Loom SOP**
+   * A personalized 5-minute video training showing them (or an assistant) how to monitor and use the automated system.
+5. **7 Days of Async Support**
+   * 1 week of Voxer/Slack support to fix bugs or make minor tweaks as the live data flows through.
+
+---
+
+### **3. Menu of High-Demand Micro-Automations**
+*(The client chooses **ONE** main system to build during the sprint)*
+
+* **Option A: The Automated Content Pipeline**
+  * *Input:* Long-form YouTube video, podcast link, or audio recording.
+  * *Output:* Automatically extracts transcripts, uses Claude to generate 3 LinkedIn posts, 1 newsletter draft, and populates a Notion content queue.
+* **Option B: Hands-Free Client Onboarding**
+  * *Input:* Client signs contract/pays invoice (Stripe/Typeform).
+  * *Output:* Drafts personalized welcome email, creates Google Drive folder, generates onboarding checklist, and creates a customized client hub.
+* **Option C: Lead Qualification & Proposal Generator**
+  * *Input:* Inquiry form filled out on website.
+  * *Output:* AI scores the lead quality, drafts a tailored sales response/proposal based on the submission, and alerts the solopreneur via Slack.
+
+---
+
+### **4. Pricing & Unit Economics**
+
+* **Price:** **$997** (One-time investment)
+  * *Alternative low-friction introductory price:* **$697** for the first 3 clients to collect testimonials.
+* **Time Commitment for You (Consultant):** ~3 to 3.5 hours total per client.
+  * *Audit Review:* 30 mins
+  * *Preparation/Testing:* 30 mins
+  * *Live Session:* 90 mins
+  * *Async Support:* ~30 mins spread over the week
+* **Effective Hourly Rate:** ~$300/hour.
+* **Client ROI:** If the client values their time at $100/hr and saves 8 hours/week, the service pays for itself in less than 2 weeks.
+
+---
+
+### **5. Sales Copy / Landing Page Outline**
+
+> **Headline:** Stop Doing $15/hr Admin Work. Build Your Custom AI Assistant in 90 Minutes.
+> 
+> **Subheadline:** A done-with-you micro-sprint designed to automate your most repetitive business task using AI—so you can focus on making money.
+>
+> **The Problem:** 
+> You're running a business alone. You spend half your day copying and pasting data, drafting repetitive emails, and manually organizing files instead of doing billable client work. 
+> 
+> **The Solution:**
+> In **The Solopreneur AI OS Sprint**, we jump on Zoom together, hook up your tools, and leave you with a fully automated, set-it-and-forget-it system by the time we hang up.
+> 
+> **How It Works:**
+> 1. **Book & Audit:** Fill out a 5-minute questionnaire showing me your bottleneck.
+> 2. **The Sprint:** We build your custom AI integration together live on Zoom.
+> 3. **Reclaim Your Time:** Hand off 10 hours of manual labor to your new automated system forever.
+>
+> **[ CTA BUTTON: Book Your 90-Minute AI Sprint ($997) ]**
+
+---
+
+### **6. How to Sell This Today (Action Plan)**
+
+1. **Identify 10 Past Clients/Contacts:** Reach out via DM or email with a low-friction soft offer:
+   > *"Hey [Name], I’m launching a micro-consulting sprint where I map out and build a custom AI workflow to save solopreneurs 5–10 hours a week. I'm taking on 3 people at a reduced rate in exchange for a short video testimonial. Want me to send over a 60-second Loom showing what workflow we could build for your business?"*
+2. **Post a "Public Teaser":** Create a video showing an automation you built for yourself (e.g., "Watch how this Make.com blueprint turns 1 audio note into 5 social posts automatically"). End with a CTA to DM the word "SPRINT".
