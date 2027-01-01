@@ -1,0 +1,75 @@
+TASK: Create a micro-consulting offer: AI workflow automation for solopreneurs
+PROVIDER: gemini  MODEL: gemini-3.5-flash
+
+Here is a complete, structured blueprint for a high-converting micro-consulting offer targeting solopreneurs.
+
+---
+
+# Offer Overview: The Solopreneur AI Workflow Sprint
+
+### 1. Positioning & Target Audience
+* **Target Audience:** Freelancers, coaches, consultants, and content creators earning $50k–$200k/year who are overwhelmed by administrative tasks and context-switching.
+* **Core Promise:** "Reclaim 5–10 hours every week by automating your most tedious business process in under 72 hours."
+* **Format:** Productized micro-consulting (Done-With-You / Light Done-For-You).
+
+---
+
+### 2. The Core Package (Deliverables)
+
+Instead of selling "AI consulting" (too vague), you sell a specific outcome delivered in **3 clear steps**:
+
+#### **Step 1: The Bottleneck Audit (Async + 30-Min Call)**
+* Client fills out a 5-minute intake form listing their daily repetitive tasks.
+* 30-minute Zoom call to identify their **#1 Time Drain** (e.g., client onboarding, content repurposing, lead qualification, or proposal writing).
+
+#### **Step 2: The Custom Build (Done-For-You)**
+You build **ONE** robust, fully integrated AI automation tailored to their workflow using tools like Zapier/Make, OpenAI/Claude API, Notion/Airtable, or Fathom/Fireflies. 
+
+* *Example Automation Menu (Client chooses one):*
+  1. **The Client Onboarding Engine:** Intake form submission $\rightarrow$ AI summarizes client needs $\rightarrow$ Generates draft proposal/contract $\rightarrow$ Creates Notion client portal.
+  2. **The Content Repurposer:** Audio transcript/video $\rightarrow$ AI converts into 1 newsletter, 3 LinkedIn posts, and 5 X (Twitter) threads formatted in their brand voice.
+  3. **The Inbox & Lead Triager:** Inbound emails/leads $\rightarrow$ AI scores lead quality, drafts personalized response, and adds to CRM.
+
+#### **Step 3: Hand-Off & Systemize (30-Min Call + Assets)**
+* 30-minute offboarding call to demo the automation and make tweaks.
+* Custom 3-minute Loom walkthrough video (for future reference).
+* A **"Prompt Vault"** (3–5 custom system prompts tailored to their brand voice/niche).
+* A 1-page **"AI Roadmap"** recommending 2–3 future automations they can build themselves or hire you for later.
+
+---
+
+### 3. Pricing & Fulfillment Strategy
+
+* **Price:** **$497 – $750** (One-time fee)
+* **Turnaround Time:** 3 to 5 business days from intake call to final delivery.
+* **Your Time Investment per Client:** 2.5 to 3.5 hours total.
+  * Audit call: 30 mins
+  * Building/Testing: 1.5 - 2 hours (using pre-made templates)
+  * Hand-off call & Loom: 45 mins
+* **Effective Hourly Rate:** ~$150 – $250/hour.
+
+---
+
+### 4. Sales Page / Marketing Copy Template
+
+> **Headline:** Stop Spending 10+ Hours a Week on Copy-Paste Admin. Let AI Do It.
+>
+> **Sub-headline:** I will build a custom AI automation for your exact business process in 5 days—so you can focus on billable work.
+> 
+> **The Problem:** You know AI can save you time, but you don't have 20 hours to figure out Make.com, write prompt chains, or troubleshoot broken zaps.
+> 
+> **The Solution:** The AI Workflow Sprint. 
+> * ❌ No 6-week agency retainers.
+> * ❌ No complex tech jargon.
+> * ✅ 1 core workflow automated.
+> ✅ Handed to you on a silver platter in 5 days.
+> 
+> **Price:** $497 | *Limited to 4 clients per month.*
+
+---
+
+### 5. Why This Model Works (Micro-Consulting Mechanics)
+
+1. **Low Friction:** $500 is a no-brainer impulse buy for a busy solopreneur saving 20+ hours a month.
+2. **Templatizable:** You build a repository of 3–4 standard automation workflows (using Make.com/Zapier). When a client buys, you simply duplicate your master template and tweak the API keys and prompts.
+3. **Upsell Potential:** ~30% of sprint clients will ask: *"Can you just automate the rest of my business?"* This naturally opens the door for a higher-ticket $2,500–$5,000 package.
